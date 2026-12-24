@@ -25,6 +25,17 @@
       "downloadURL": "",
       "localizedDescription": "点击加入交流群，群号 761571864",
       "category": "交流"
+    },
+    {
+      "name": "加入 TG 频道：LumaHubRelease",
+      "bundleIdentifier": "com.lumahub.tgchannel",
+      "version": "",
+      "versionDate": "2026-12-25",
+      "size": 0,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+      "downloadURL": "",
+      "localizedDescription": "点击加入 TG 频道，频道 @LumaHubRelease",
+      "category": "交流"
     }
   ]
 }
