@@ -5,6 +5,28 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "液态玻璃助手",
+      "bundleIdentifier": "com.zhosix.glass",
+      "version": "1.0.6",
+      "versionDate": "2026-12-24T14:15:23+08:00",
+      "size": 1959221,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/8_LiquidGlassHelper-1.0.6_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/8_LiquidGlassHelper-1.0.6.ipa",
+      "localizedDescription": "更新日志：增强小红书和微博稳定性",
+      "category": "工具"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "version": "3.2.6",
+      "versionDate": "2026-12-24T14:14:26+08:00",
+      "size": 70396121,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6.ipa",
+      "localizedDescription": "免越狱砸壳 APP 3.2.6\n\n—pxx917144686\n更新TF页历史版本",
+      "category": "工具"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "version": "0.9.90",
