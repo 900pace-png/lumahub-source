@@ -5,6 +5,17 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "version": "1.2.0",
+      "versionDate": "2026-12-24",
+      "size": 7135513,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/5_GestaltX_1.2.0_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/5_GestaltX_1.2.0.ipa",
+      "localizedDescription": "🔧 𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫：𝗶𝗣𝗵𝗼𝗻𝗲 与 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑器\n𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫 是适用于 𝗶𝗣𝗵𝗼𝗻𝗲 和 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑工具，无需越狱即可在本机修改系统功能标记，用来开启灵动岛、全天候显示、国行 𝗔𝗽𝗽𝗹𝗲 智能等隐藏能力。𝗚𝗣𝗟-𝟯.𝟬 开源，免费使用。\n\n💎 功能介绍\n• 显示：灵动岛、全天候显示、𝗛𝗗𝗥 照片、壁纸视差等显示开关\n• 设备：机型名称、充电上限、轻点唤醒、相机控制、操作按钮等\n• 智能：独立地区代码选项，国行可尝试开启 𝗔𝗽𝗽𝗹𝗲 智能与 𝗦𝗶𝗿𝗶 𝗔𝗜\n• 国行限制：解除 𝗖𝗛/𝗔 限制，可尝试解除添加 𝗲𝗦𝗜𝗠 限制\n• 𝗶𝗣𝗮𝗱：𝗔𝗽𝗽𝗹𝗲 𝗣𝗲𝗻𝗰𝗶𝗹、台前调度、𝗶𝗣𝗮𝗱 应用兼容性\n• 个性化：锁屏文字、壁纸包、𝗔𝗽𝗽 启动图、自定义通知铃声\n• 字段编辑：读取、搜索、增删改 𝗖𝗮𝗰𝗵𝗲𝗘𝘅𝘁𝗿𝗮 字段，支持导入导出 𝗽𝗹𝗶𝘀𝘁\n• 安全：写入前自动备份、写入后校验，支持逐项还原与备份恢复\n\n🆕 本次更新 𝘃𝟭.𝟮.𝟬\n• 支持范围扩展至 𝗶𝗢𝗦 𝟮𝟲.𝟬 – 𝟮𝟳.𝟰 𝗯𝗲𝘁𝗮，适配最新系统\n",
+      "category": "工具"
+    },
+    {
       "name": "MLoc",
       "bundleIdentifier": "com.huami.mloc",
       "version": "1.4",
