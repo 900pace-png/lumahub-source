@@ -5,6 +5,83 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "version": "1.3.4",
+      "versionDate": "2026-12-25T02:02:18+08:00",
+      "size": 49021933,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_BiliSail-1.3.4_1-ios-arm64-unsigned_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_BiliSail-1.3.4_1-ios-arm64-unsigned.ipa",
+      "localizedDescription": "BiliSail 哔帆 1.3.4+1\nB站第三方客户端：原生播放、弹幕、批量离线下载、登录同步。\n门槛：iOS 15+，免费，未签名包需自签。",
+      "category": "工具"
+    },
+    {
+      "name": "Blitz",
+      "bundleIdentifier": "app.blitzsign.ios",
+      "version": "0.2",
+      "versionDate": "2026-12-25T02:02:17+08:00",
+      "size": 5392663,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_Blitz_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_Blitz.ipa",
+      "localizedDescription": "Blitz 0.2\n极简签名工具：分享 IPA 进来就签好安装，不用电脑/VPN/配对。\n门槛：iOS 26+，需付费开发者账号，免费 Apple ID 用不了。",
+      "category": "工具"
+    },
+    {
+      "name": "PPSign",
+      "bundleIdentifier": "com.linkpass.ppsign",
+      "version": "1.0.4",
+      "versionDate": "2026-12-25T02:02:16+08:00",
+      "size": 22802775,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_PPSign-v1.0.4_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_PPSign-v1.0.4.ipa",
+      "localizedDescription": "PPSign 1.0.4\nFeather 分支签名工具：插件注入、浏览器/WebDAV 传文件、下载管理、软件源。\n门槛：iOS 16+，免费开源，需自己证书。",
+      "category": "工具"
+    },
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "version": "2.3.1",
+      "versionDate": "2026-12-25T02:02:15+08:00",
+      "size": 64217163,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_SideKite_2.3.1_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_SideKite_2.3.1.ipa",
+      "localizedDescription": "SideKite 2.3.1\n全能签名工具：Apple ID/证书签名、7天续签不用 Wi-Fi 和回环 VPN，带插件管理/JIT/文件工具。\n门槛：iOS 17+，免费。",
+      "category": "工具"
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "version": "2.2",
+      "versionDate": "2026-12-25T02:02:14+08:00",
+      "size": 8179061,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2.ipa",
+      "localizedDescription": "GlassForSlabs 2.2 直板也要玻璃\n给微信/QQ/小红书/B站等单独或批量开液态玻璃效果，可还原。\n门槛：iOS 26+，免费开源。小红书需 iOS 27.1+。",
+      "category": "工具"
+    },
+    {
+      "name": "GoldenNugget",
+      "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
+      "version": "10.1",
+      "versionDate": "2026-12-25T02:02:13+08:00",
+      "size": 10095765,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GoldenNuggetMobile_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GoldenNuggetMobile.ipa",
+      "localizedDescription": "GoldenNugget Mobile 10.1.1\n本机系统魔改：动态壁纸、关 OTA/屏幕时间等，未越狱不用电脑。\n门槛：iOS 26.2–27.0+，免费开源。改系统前先备份，有数据丢失/白苹果风险。",
+      "category": "工具"
+    },
+    {
+      "name": "HDmanager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "version": "0.7.3",
+      "versionDate": "2026-12-25T02:02:12+08:00",
+      "size": 1866518,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3.ipa",
+      "localizedDescription": "HDManager 0.7.3\n应用数据管理+备份+按应用清缓存，hotd0g 沙盒逃逸，未越狱可用。\n门槛：iOS 16+，免费开源，证书自签。",
+      "category": "工具"
+    },
+    {
       "name": "液态玻璃助手",
       "bundleIdentifier": "com.zhosix.glass",
       "version": "1.0.6",
