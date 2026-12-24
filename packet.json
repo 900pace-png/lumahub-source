@@ -1,0 +1,19 @@
+{
+  "name": "LumaHub 抓包软件源",
+  "subtitle": "Telegram 抓包频道自动更新",
+  "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+  "message": "LumaHub 抓包软件源",
+  "apps": [
+    {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "version": "1.4",
+      "versionDate": "2026-12-24",
+      "size": 4095886,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4.ipa",
+      "localizedDescription": "🌍 全局虚拟定位 MLoc 1.4\n\n• 基于 CVE-2026-114015 的 MITM 下发本机定位\n• 不会被判定为模拟定位\n• 支持 iOS / iPadOS 26.0 – 27.3；27.3.1 已修复\n• 上游项目  wloc-ios\n\n🐱开源地址：huami1314/mloc",
+      "category": "工具"
+    }
+  ]
+}
