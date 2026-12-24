@@ -5,6 +5,17 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "version": "0.9.90",
+      "versionDate": "2026-12-24",
+      "size": 4304521,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/6_WQFiles-0.9.90_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/6_WQFiles-0.9.90.ipa",
+      "localizedDescription": "📁 WQ Files：iOS 文件管理器加上了磁盘占用图\n\n🆕 更新\n•每个文件夹可以看磁盘占用饼图，点进去继续看\n•导入同名文件夹时可以合并或替换\n•文本查看器里可以搜索，WebP 等图片可以直接打开\n•提供 IPA 和巨魔 tipa，最低 iOS 15\n\n🐱 github.com/kolbicz/WQFiles",
+      "category": "工具"
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "version": "1.2.0",
