@@ -1,8 +1,8 @@
 {
-  "name": "LumaHub 官方软件源",
-  "subtitle": "LumaHub 官方源",
+  "name": "LumaHub官方源",
+  "subtitle": "LumaHub内测中",
   "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
-  "message": "LumaHub 官方软件源",
+  "message": "LumaHub内测中",
   "apps": [
     {
       "name": "LumaHub",
@@ -14,6 +14,17 @@
       "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/v3.11/SignTool_v3.11_personal.ipa",
       "localizedDescription": "LumaHub 官方版",
       "category": "工具"
+    },
+    {
+      "name": "加入 QQ 交流群：761571864",
+      "bundleIdentifier": "com.lumahub.qqgroup",
+      "version": "",
+      "versionDate": "2026-12-25",
+      "size": 0,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+      "downloadURL": "",
+      "localizedDescription": "点击加入交流群，群号 761571864",
+      "category": "交流"
     }
   ]
 }
