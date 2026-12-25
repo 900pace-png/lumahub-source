@@ -98,7 +98,7 @@
       "version": "1.9",
       "versionDate": "2026-12-25T19:10:11+08:00",
       "size": 814736,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/xiaohongshu.png",
+      "iconURL": "",
       "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/XHSNative-1.9.dylib",
       "localizedDescription": "XHSNative 小红书液态玻璃 1.9\ndylib 插件，注入目标：小红书\n给小红书加液态玻璃界面+图文/视频无水印保存。把 dylib 注入砸壳小红书 IPA 再自签。\n免费开源。",
       "category": "插件"
@@ -142,7 +142,7 @@
       "version": "3.0",
       "versionDate": "2026-12-25T19:10:11+08:00",
       "size": 466586,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/douyin.png",
+      "iconURL": "",
       "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/com.huami.dyyy_3.0_iphoneos-arm64.deb",
       "localizedDescription": "DYYY 抖音增强 3.0\ndeb 插件，注入目标：抖音\n调整抖音 UI、全屏清屏、倍速、无水印保存，双指长按进设置。用 LumaHub 注入 deb 到抖音 IPA。\n免费开源。",
       "category": "插件"
@@ -153,7 +153,7 @@
       "version": "1.2.7",
       "versionDate": "2026-12-25T19:10:11+08:00",
       "size": 1025984,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/douyin.png",
+      "iconURL": "",
       "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/DYstorage_1.2.7.dylib",
       "localizedDescription": "DYstorage 抖音插件管理 1.2.7\ndylib 插件，注入目标：抖音\n把抖音设置页里所有第三方插件入口收进一个二级页统一管理，注入多个抖音插件时特别方便。\n免费。",
       "category": "插件"
@@ -164,7 +164,7 @@
       "version": "1.0.1",
       "versionDate": "2026-12-25T19:10:11+08:00",
       "size": 147392,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/xiaohongshu.png",
+      "iconURL": "",
       "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/XHSLiquid.dylib",
       "localizedDescription": "XHSLiquid 1.0.1\ndylib 插件，注入目标：小红书\n绕过版本检查开启液态玻璃底栏，双指长按2秒呼出面板。注入砸壳小红书 IPA 自签。\n免费。",
       "category": "插件"
@@ -175,7 +175,7 @@
       "version": "0.0.8a",
       "versionDate": "2026-12-25T19:10:11+08:00",
       "size": 1576704,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/prisonflex.png",
+      "iconURL": "",
       "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PrisonFLEX.dylib",
       "localizedDescription": "PrisonFLEX 0.0.8a\ndylib 插件，注入目标：任意 App\n三指长按呼出 FLEX 调试面板，查界面层级、网络请求、文件。玩机调试必备。\n免费开源。",
       "category": "插件"
