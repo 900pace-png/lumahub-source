@@ -16,6 +16,17 @@
       "category": "游戏"
     },
     {
+      "name": "地铁跑酷",
+      "bundleIdentifier": "com.kiloo.subwaysurf.cn",
+      "version": "7.09.0",
+      "versionDate": "2026-12-26T01:46:06+08:00",
+      "size": 724779129,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/9_7.09.0___icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/9_7.09.0__.ipa",
+      "localizedDescription": "✅地铁跑酷  7.09.0  更新\n\n✅无敌状态\n✅无限跳跃和滑板\n✅解锁全部人物、滑板、背饰\n✅十倍得分\n✅无视任何障碍物\n✅修复证书闪退问题\n✅巨魔或者 证书签名安装软件\n\n🏷️#地铁跑酷 #游戏\n\n❇️ 资源频道               💬交流群组",
+      "category": "工具"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "version": "0.2.6",
