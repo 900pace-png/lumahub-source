@@ -8,5 +8,5 @@
   "fullChangelog": "1. 解锁请求第一顺位改走自有域名 e.aesa.top，国内直连可用，workers.dev 与 Vercel 默认域名保留兜底。\n2. 安装引擎4 改为自有中继 e.aesa.top，国内直连测速与安装可用。\n3. 其余功能不变，保留此前全部修复。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 09:04:49"
+  "releaseDate": "2026-12-25 17:05:03"
 }
