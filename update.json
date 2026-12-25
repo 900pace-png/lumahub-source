@@ -1,13 +1,13 @@
 {
-  "version": "1.3.65",
-  "build": 267,
-  "size": 6171986,
-  "sha256": "af7df51cfcbc49a92713e63c2c1e5988c9a9f710e06204da8365b9501e3e8a00",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.65_personal.ipa",
-  "changelog": "修复在线更新不弹、底栏重影。",
-  "fullChangelog": "1. 在线更新三条线路并行检测、取最新一份，旧缓存不再挡住新版弹窗。\n2. 底栏液态玻璃加材质模糊与主题底色，滚动文字不再透过底栏叠在图标上。\n3. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.66",
+  "build": 268,
+  "size": 6173022,
+  "sha256": "82dd81149d74b51b065038bcb60f9254c5ef207cb16f6029d17c64b35270add1",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.66_personal.ipa",
+  "changelog": "插件图标换成精致拼图图标。",
+  "fullChangelog": "1. 插件统一图标改为主题色渐变底加白色拼图，列表和详情一致。\n2. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 19:57:33",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.65/LumaHub_v1.3.65_personal.ipa"
+  "releaseDate": "2026-12-25 12:11:34",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.66/LumaHub_v1.3.66_personal.ipa"
 }
