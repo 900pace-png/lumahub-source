@@ -1,13 +1,13 @@
 {
-  "version": "1.3.60",
-  "build": 262,
-  "size": 6169769,
-  "sha256": "2a993eda1170a8df33471f098a67fc4cab6676a33220b897d9f04a735e878f71",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.60_personal.ipa",
-  "changelog": "资源库插件图标修复：插件显示真实/目标 App 图标，无图标显示拼图占位，不再全是羽毛。",
-  "fullChangelog": "1. dylib/deb 插件补真实图标（抖音/小红书等目标 App 图标）。\n2. 无图标插件显示拼图占位，IPA 显示 App 占位。",
+  "version": "1.3.61",
+  "build": 263,
+  "size": 6169579,
+  "sha256": "266577c55cf73e27e66e35a808f70110981d8cb8809f883ee27858f01608a48d",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.61_personal.ipa",
+  "changelog": "修复图标：官方源/资源库恢复羽毛图标，QQ/TG 条目企鹅/纸飞机图，插件统一拼图图标。",
+  "fullChangelog": "1. 软件源列表官方源/资源库恢复羽毛品牌图标，不再空方框。\n2. 应用库置顶 QQ 群/TG 频道条目显示企鹅/纸飞机图。\n3. dylib/deb 插件统一拼图图标，不再用抖音/小红书等目标 App 图标。\n4. 占位只针对无图标条目，详情页图标与列表一致。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 11:31:38",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.60/LumaHub_v1.3.60_personal.ipa"
+  "releaseDate": "2026-12-25 11:40:22",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.61/LumaHub_v1.3.61_personal.ipa"
 }
