@@ -1,13 +1,13 @@
 {
-  "version": "1.3.64",
-  "build": 266,
-  "size": 6170131,
-  "sha256": "d93252b4de9711d241eb9c10c08a96fd4e7b2a2205c30ae750ec1219a801d545",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.64_personal.ipa",
-  "changelog": "测试更新",
-  "fullChangelog": "1. 冷启动和回前台每次都检测在线更新，去掉 5 分钟节流。\n2. 点稍后同版 24 小时不再弹的规则保留。",
+  "version": "1.3.65",
+  "build": 267,
+  "size": 6171986,
+  "sha256": "af7df51cfcbc49a92713e63c2c1e5988c9a9f710e06204da8365b9501e3e8a00",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.65_personal.ipa",
+  "changelog": "修复在线更新不弹、底栏重影。",
+  "fullChangelog": "1. 在线更新三条线路并行检测、取最新一份，旧缓存不再挡住新版弹窗。\n2. 底栏液态玻璃加材质模糊与主题底色，滚动文字不再透过底栏叠在图标上。\n3. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.64/LumaHub_v1.3.64_personal.ipa"
+  "releaseDate": "2026-12-25 19:57:33",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.65/LumaHub_v1.3.65_personal.ipa"
 }
