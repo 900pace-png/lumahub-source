@@ -1,12 +1,12 @@
 {
-  "version": "1.3.53",
-  "build": 255,
-  "size": 6377640,
-  "sha256": "d88d95f22f7bcb7f1133af9dac3a6356289e2d4ebfd48d9a1dfdfb3388323843",
-  "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.53/LumaHub_v1.3.53_personal.ipa",
-  "changelog": "国内直连域名上线：解锁和安装引擎4 改走自有域名 e.aesa.top，不开代理也能解锁和安装。",
-  "fullChangelog": "1. 解锁请求第一顺位改走自有域名 e.aesa.top，国内直连可用，workers.dev 与 Vercel 默认域名保留兜底。\n2. 安装引擎4 改为自有中继 e.aesa.top，国内直连测速与安装可用。\n3. 其余功能不变，保留此前全部修复。",
+  "version": "1.3.54",
+  "build": 256,
+  "size": 6377290,
+  "sha256": "db4195167b2f9a42279c4619a7392d43169f17cfe95293ee9024dce42f3c4e36",
+  "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.54/LumaHub_v1.3.54_personal.ipa",
+  "changelog": "去掉本地证书，自有中继 e.aesa.top 升为引擎1，安装优先走自有线路。",
+  "fullChangelog": "1. 安装引擎页去掉本地证书（证书已到期），原来选本地证书的自动切回自动。\n2. 自有中继 e.aesa.top 升为引擎1，自动竞速优先；原引擎1/2/3 顺延为引擎2/3/4。\n3. 其余功能不变，保留此前全部修复。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 17:05:03"
+  "releaseDate": "2026-12-25 09:15:03"
 }
