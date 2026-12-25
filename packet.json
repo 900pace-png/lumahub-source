@@ -5,6 +5,17 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "Provenance 全能模拟器",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "version": "3.3.0",
+      "versionDate": "2026-12-26T02:07:45+08:00",
+      "size": 1076407494,
+      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/Provenance_3.3.0_icon.png",
+      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/Provenance-3.3.0-iOS.ipa",
+      "localizedDescription": "🎮 Provenance 3.3.0 全能复古模拟器（约 1GB 大包）\n\n• 60+ 主机系统：NES/SNES/N64/GBA/PS1/世嘉/街机等，内置上百个模拟核心\n• iCloud 同步 ROM、存档、BIOS 和封面\n• 支持手柄、控制器皮肤、RetroAchievements 成就\n• 原生 iOS 界面，支持即时存档和视频滤镜\n• 游戏 ROM 和 BIOS 需自备，包内不含游戏\n\n系统要求：iOS 16.0+，未越狱可签，未签名包用 LumaHub 签名安装；包约 1GB，下载和签名请留足空间\n🐱开源地址：Provenance-Emu/Provenance（官方包）",
+      "category": "游戏"
+    },
+    {
       "name": "Facet",
       "bundleIdentifier": "com.huami.facet",
       "version": "0.2.6",
