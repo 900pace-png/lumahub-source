@@ -1,7 +1,7 @@
 {
   "name": "LumaHub官方源",
   "subtitle": "LumaHub内测中",
-  "iconURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/icon_blue.png",
+  "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
   "message": "LumaHub内测中",
   "apps": [
     {
@@ -10,8 +10,8 @@
       "version": "1.3.83",
       "versionDate": "2026-12-26",
       "size": 6448550,
-      "iconURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/icon_blue.png",
-      "downloadURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
       "localizedDescription": "LumaHub 官方版，支持软件内在线更新",
       "category": "工具"
     },
@@ -21,8 +21,8 @@
       "version": "1.3.83",
       "versionDate": "2026-12-26",
       "size": 6448550,
-      "iconURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/icon_blue.png",
-      "downloadURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
       "localizedDescription": "点击加入交流群，群号 1051107727",
       "category": "交流"
     },
@@ -32,8 +32,8 @@
       "version": "1.3.83",
       "versionDate": "2026-12-26",
       "size": 6448550,
-      "iconURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/icon_blue.png",
-      "downloadURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
       "localizedDescription": "点击加入 TG 频道，频道 @LumaHubRelease",
       "category": "交流"
     }
