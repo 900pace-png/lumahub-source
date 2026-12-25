@@ -1,13 +1,13 @@
 {
-  "version": "1.3.57",
-  "build": 259,
-  "size": 6155929,
-  "sha256": "eead6018bd8ab2d42b68a3b24289ae37697926c26baeb1219119ffc8ab94b1b5",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.57_personal.ipa",
-  "changelog": "功能解锁弹窗换自绘 UI：解锁、加入 TG 频道（机器人）、加入 QQ 群聊；引导页改为获取 UDID 介绍。",
-  "fullChangelog": "1. 功能解锁弹窗自绘液态玻璃 UI，不再用系统弹窗。\n2. 提示本工具免费开放，TG 频道领取解锁码，没有 TG 的加 QQ 群联系管理员。\n3. 软件源解锁弹窗同步自绘。\n4. 首次引导第二页改为获取 UDID 介绍。",
+  "version": "1.3.58",
+  "build": 260,
+  "size": 6159314,
+  "sha256": "1d541c3c16ced8de53e918b95515893a22954c103f650c37a6f81515bde059e5",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.58_personal.ipa",
+  "changelog": "修复资源库下载慢/卡死：资源文件走 CDN 加速，下载断流自动重连、换线路，不再卡 0 B/s。",
+  "fullChangelog": "1. 资源库小文件改走 jsDelivr CDN 下载。\n2. github.com 地址自动改写镜像线路，失败逐条切换。\n3. 分片下载 20 秒零进度自动重连并降连接数，连续断流换备用线路续下。\n4. 连接数按文件大小封顶，小文件不再开几十条连接互相挤占。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 11:04:39",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.57/LumaHub_v1.3.57_personal.ipa"
+  "releaseDate": "2026-12-25 11:12:34",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.58/LumaHub_v1.3.58_personal.ipa"
 }
