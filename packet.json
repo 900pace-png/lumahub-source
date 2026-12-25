@@ -11,7 +11,7 @@
       "versionDate": "2026-12-25T10:14:46+08:00",
       "size": 8962339,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_3106-3.2.13-unsigned_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_3106-3.2.13-unsigned.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_3106-3.2.13-unsigned.ipa",
       "localizedDescription": "3106 3.2.13 无越狱容器管理黑科技\n改区/开 Apple 智能、改灵动岛/锁屏文字/启动图、清开屏广告缓存、应用存档备份、任意文件替换、壁纸与拨号主题、状态栏/液态玻璃定制。\n门槛：iOS 27.0-27.2 可用（她 27.0.1 在范围内），免费开源，未签名需自签；注意 iOS 27 需要带 App Group 的显式描述文件，通配符证书描述文件不支持。改系统项有白苹果风险，先备份。",
       "category": "工具"
     },
@@ -44,7 +44,7 @@
       "versionDate": "2026-12-25T02:02:14+08:00",
       "size": 8179061,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_GlassForSlabs_2.2.ipa",
       "localizedDescription": "GlassForSlabs 2.2 直板也要玻璃\n给微信/QQ/小红书/B站等单独或批量开液态玻璃效果，可还原。\n门槛：iOS 26+，免费开源。小红书需 iOS 27.1+。",
       "category": "工具"
     },
@@ -55,7 +55,7 @@
       "versionDate": "2026-12-25T02:02:13+08:00",
       "size": 10095765,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GoldenNuggetMobile_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GoldenNuggetMobile.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_GoldenNuggetMobile.ipa",
       "localizedDescription": "GoldenNugget Mobile 10.1.1\n本机系统魔改：动态壁纸、关 OTA/屏幕时间等，未越狱不用电脑。\n门槛：iOS 26.2–27.0+，免费开源。改系统前先备份，有数据丢失/白苹果风险。",
       "category": "工具"
     },
@@ -66,7 +66,7 @@
       "versionDate": "2026-12-25T02:02:12+08:00",
       "size": 1866518,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_HDmanager-0.7.3.ipa",
       "localizedDescription": "HDManager 0.7.3\n应用数据管理+备份+按应用清缓存，hotd0g 沙盒逃逸，未越狱可用。\n门槛：iOS 16+，免费开源，证书自签。",
       "category": "工具"
     },
@@ -77,7 +77,7 @@
       "versionDate": "2026-12-24T14:15:23+08:00",
       "size": 1959221,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/8_LiquidGlassHelper-1.0.6_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/8_LiquidGlassHelper-1.0.6.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/8_LiquidGlassHelper-1.0.6.ipa",
       "localizedDescription": "更新日志：增强小红书和微博稳定性",
       "category": "工具"
     },
@@ -99,7 +99,7 @@
       "versionDate": "2026-12-24T13:57:46+08:00",
       "size": 4304521,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/6_WQFiles-0.9.90_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/6_WQFiles-0.9.90.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/6_WQFiles-0.9.90.ipa",
       "localizedDescription": "📁 WQ Files：iOS 文件管理器加上了磁盘占用图\n\n🆕 更新\n•每个文件夹可以看磁盘占用饼图，点进去继续看\n•导入同名文件夹时可以合并或替换\n•文本查看器里可以搜索，WebP 等图片可以直接打开\n•提供 IPA 和巨魔 tipa，最低 iOS 15\n\n🐱 github.com/kolbicz/WQFiles",
       "category": "工具"
     },
@@ -110,7 +110,7 @@
       "versionDate": "2026-12-24T13:51:47+08:00",
       "size": 7135513,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/5_GestaltX_1.2.0_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/5_GestaltX_1.2.0.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/5_GestaltX_1.2.0.ipa",
       "localizedDescription": "🔧 𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫：𝗶𝗣𝗵𝗼𝗻𝗲 与 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑器\n𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫 是适用于 𝗶𝗣𝗵𝗼𝗻𝗲 和 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑工具，无需越狱即可在本机修改系统功能标记，用来开启灵动岛、全天候显示、国行 𝗔𝗽𝗽𝗹𝗲 智能等隐藏能力。𝗚𝗣𝗟-𝟯.𝟬 开源，免费使用。\n\n💎 功能介绍\n• 显示：灵动岛、全天候显示、𝗛𝗗𝗥 照片、壁纸视差等显示开关\n• 设备：机型名称、充电上限、轻点唤醒、相机控制、操作按钮等\n• 智能：独立地区代码选项，国行可尝试开启 𝗔𝗽𝗽𝗹𝗲 智能与 𝗦𝗶𝗿𝗶 𝗔𝗜\n• 国行限制：解除 𝗖𝗛/𝗔 限制，可尝试解除添加 𝗲𝗦𝗜𝗠 限制\n• 𝗶𝗣𝗮𝗱：𝗔𝗽𝗽𝗹𝗲 𝗣𝗲𝗻𝗰𝗶𝗹、台前调度、𝗶𝗣𝗮𝗱 应用兼容性\n• 个性化：锁屏文字、壁纸包、𝗔𝗽𝗽 启动图、自定义通知铃声\n• 字段编辑：读取、搜索、增删改 𝗖𝗮𝗰𝗵𝗲𝗘𝘅𝘁𝗿𝗮 字段，支持导入导出 𝗽𝗹𝗶𝘀𝘁\n• 安全：写入前自动备份、写入后校验，支持逐项还原与备份恢复\n\n🆕 本次更新 𝘃𝟭.𝟮.𝟬\n• 支持范围扩展至 𝗶𝗢𝗦 𝟮𝟲.𝟬 – 𝟮𝟳.𝟰 𝗯𝗲𝘁𝗮，适配最新系统\n",
       "category": "工具"
     },
@@ -121,7 +121,7 @@
       "versionDate": "2026-12-24T13:10:36+08:00",
       "size": 4095886,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3_MLoc_1.4.ipa",
       "localizedDescription": "🌍 全局虚拟定位 MLoc 1.4\n\n• 基于 CVE-2026-114015 的 MITM 下发本机定位\n• 不会被判定为模拟定位\n• 支持 iOS / iPadOS 26.0 – 27.3；27.3.1 已修复\n• 上游项目  wloc-ios\n\n🐱开源地址：huami1314/mloc",
       "category": "工具"
     }
