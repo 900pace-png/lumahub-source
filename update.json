@@ -3,10 +3,11 @@
   "build": 257,
   "size": 6145713,
   "sha256": "f3f6b4f2b884217f3fb5efe0a41736401ad6e82d0e2d19552db6e24d30de49a7",
-  "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.55/LumaHub_v1.3.55_personal.ipa",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.55_personal.ipa",
   "changelog": "新增功能解锁：签名/网盘/清理/图集需解锁，加入TG频道免费领永久码。",
   "fullChangelog": "1. 新增功能解锁：签名/网盘/清理/图集需解锁，资源页免费。\n2. 加入 TG 频道 @LumaHubRelease 与交流群 @LumaHubcommunicate 免费领永久功能码。\n3. 功能码与软件源码完全隔离，验证走 e.aesa.top 国内直连。\n4. 混淆、防篡改、防注入加强，规则数据服务器下发。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 10:44:14"
+  "releaseDate": "2026-12-25 10:44:14",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.55/LumaHub_v1.3.55_personal.ipa"
 }
