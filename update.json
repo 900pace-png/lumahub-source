@@ -1,13 +1,13 @@
 {
-  "version": "1.3.66",
-  "build": 268,
-  "size": 6173022,
-  "sha256": "82dd81149d74b51b065038bcb60f9254c5ef207cb16f6029d17c64b35270add1",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.66_personal.ipa",
-  "changelog": "插件图标换成精致拼图图标。",
-  "fullChangelog": "1. 插件统一图标改为主题色渐变底加白色拼图，列表和详情一致。\n2. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.67",
+  "build": 269,
+  "size": 6190742,
+  "sha256": "c071461765e674978b9d7a22dabc4eb99c5ffac2daba72e9eac900dbee1d44ba",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.67_personal.ipa",
+  "changelog": "在线更新改成卡内四步走完：准备、下载、签名、提交，不跳页不打断。",
+  "fullChangelog": "1. 点「立即更新」留在同一更新卡内四步进度：准备→下载→签名→提交，完成打勾、进行中高亮，下载显示百分比和已下载大小，签名显示百分比。\n2. 全程不跳下载列表、不弹签名页和通知权限、不露签名日志；底部可停止更新，失败可重试。\n3. 提交后在系统弹窗点「安装」即可，系统拉完更新包自动返回桌面看安装进度；同版不再重复弹更新。\n4. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 12:11:34",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.66/LumaHub_v1.3.66_personal.ipa"
+  "releaseDate": "2026-12-25 12:26:52",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.67/LumaHub_v1.3.67_personal.ipa"
 }
