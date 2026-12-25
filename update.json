@@ -1,17 +1,17 @@
 {
-  "version": "1.3.83",
-  "build": 285,
-  "size": 6442570,
-  "sha256": "1e3f0a131e4c3ab0fe945514d1d4578b118570b59f1f49437f7b6b6dc1a5532d",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa",
-  "changelog": "测试更新",
-  "fullChangelog": "测试更新。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.84",
+  "build": 286,
+  "size": 6448486,
+  "sha256": "960518b94095eaa8d569c5467068a4a3d7e55b4cbfa7da655c2e4884cadc4761",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.84_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.84/LumaHub_v1.3.84_personal.ipa",
+  "changelog": "默认值调整：跟随系统默认开、智能启用证书权限默认关、导入后自动清理默认开",
+  "fullChangelog": "默认值调整：外观主题跟随系统默认打开；签名默认配置智能启用证书权限默认关闭；下载配置导入后自动清理默认打开。已保存的选择不覆盖。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa"
+    "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.84_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.84/LumaHub_v1.3.84_personal.ipa"
   ]
 }
