@@ -1,13 +1,13 @@
 {
-  "version": "1.3.68",
-  "build": 270,
-  "size": 6439481,
-  "sha256": "256339c90299b97533b98f1d680816e98d5ebe9a07bf39a539732875b514e276",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.68_personal.ipa",
-  "changelog": "更新检测改走自有中继，根治一直收不到新版更新。",
-  "fullChangelog": "1. 更新清单第一顺位走自有中继 e.aesa.top，国内直连、永远最新，不再被镜像旧缓存挡住。\n2. 其余线路保留并行取最新一份。\n3. 签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.69",
+  "build": 271,
+  "size": 6439482,
+  "sha256": "811afef102b8204cbdb70473c71be61f5e619a505e5a8f5eefb6b73239942ecb",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.69_personal.ipa",
+  "changelog": "测试更新",
+  "fullChangelog": "测试更新弹窗走自有中继。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 23:14:09",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.68/LumaHub_v1.3.68_personal.ipa"
+  "releaseDate": "2026-12-25 15:17:53",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.69/LumaHub_v1.3.69_personal.ipa"
 }
