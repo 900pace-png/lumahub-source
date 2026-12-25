@@ -1,13 +1,13 @@
 {
-  "version": "1.3.62",
-  "build": 264,
-  "size": 6171395,
-  "sha256": "d79103f82deeea706cc367fdd79a0855b01b3283cd84175a76ca5914f745c065",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.62_personal.ipa",
-  "changelog": "获取 UDID 改自有线路（国内直连），不再卡在正在准备描述文件。",
-  "fullChangelog": "1. UDID 描述文件走 e.aesa.top 自有线路，第三方兜底。\n2. 准备超时 10 秒自动切换，不再无限转。",
+  "version": "1.3.63",
+  "build": 265,
+  "size": 6170132,
+  "sha256": "60551ba56c5bb85d9f08687e667deb11b3453d264d82d0a5e2670e70f2e029e5",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.63_personal.ipa",
+  "changelog": "每次进入应用都检测一次更新。",
+  "fullChangelog": "1. 冷启动和回前台每次都检测在线更新，去掉 5 分钟节流。\n2. 点稍后同版 24 小时不再弹的规则保留。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 19:44:46",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.62/LumaHub_v1.3.62_personal.ipa"
+  "releaseDate": "2026-12-25 19:48:22",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.63/LumaHub_v1.3.63_personal.ipa"
 }
