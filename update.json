@@ -1,13 +1,13 @@
 {
-  "version": "1.3.61",
-  "build": 263,
-  "size": 6169579,
-  "sha256": "266577c55cf73e27e66e35a808f70110981d8cb8809f883ee27858f01608a48d",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.61_personal.ipa",
-  "changelog": "修复图标：官方源/资源库恢复羽毛图标，QQ/TG 条目企鹅/纸飞机图，插件统一拼图图标。",
-  "fullChangelog": "1. 软件源列表官方源/资源库恢复羽毛品牌图标，不再空方框。\n2. 应用库置顶 QQ 群/TG 频道条目显示企鹅/纸飞机图。\n3. dylib/deb 插件统一拼图图标，不再用抖音/小红书等目标 App 图标。\n4. 占位只针对无图标条目，详情页图标与列表一致。",
+  "version": "1.3.62",
+  "build": 264,
+  "size": 6171395,
+  "sha256": "d79103f82deeea706cc367fdd79a0855b01b3283cd84175a76ca5914f745c065",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.62_personal.ipa",
+  "changelog": "获取 UDID 改自有线路（国内直连），不再卡在正在准备描述文件。",
+  "fullChangelog": "1. UDID 描述文件走 e.aesa.top 自有线路，第三方兜底。\n2. 准备超时 10 秒自动切换，不再无限转。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 11:40:22",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.61/LumaHub_v1.3.61_personal.ipa"
+  "releaseDate": "2026-12-25 19:44:46",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.62/LumaHub_v1.3.62_personal.ipa"
 }
