@@ -1,13 +1,13 @@
 {
-  "version": "1.3.70",
-  "build": 272,
-  "size": 6439481,
-  "sha256": "cd338da3630204ea03d01a18082ee116ad056765655568155883533b9f9423dd",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.70_personal.ipa",
-  "changelog": "测试更新",
-  "fullChangelog": "测试更新弹窗走自有中继。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.71",
+  "build": 273,
+  "size": 6439445,
+  "sha256": "afa226250df46e2aa9eafb4e0ded916cb9fce3da8ec3dc769ea4a8eb22c72402",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.71_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.71/LumaHub_v1.3.71_personal.ipa",
+  "changelog": "修复点立即更新闪退",
+  "fullChangelog": "修复四步更新页约束异常导致的点立即更新闪退。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 15:22:53",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.70/LumaHub_v1.3.70_personal.ipa"
+  "releaseDate": "2026-12-25"
 }
