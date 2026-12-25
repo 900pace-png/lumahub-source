@@ -3,17 +3,15 @@
   "build": 285,
   "size": 6442570,
   "sha256": "1e3f0a131e4c3ab0fe945514d1d4578b118570b59f1f49437f7b6b6dc1a5532d",
-  "downloadURL": "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
-  "downloadURL2": "https://gh-proxy.com/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa",
   "changelog": "测试更新",
   "fullChangelog": "测试更新。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://jsd.onmicrosoft.cn/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
-    "https://gh-proxy.com/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa",
-    "https://e.aesa.top/api/update-ipa"
+    "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.83_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.83/LumaHub_v1.3.83_personal.ipa"
   ]
 }
