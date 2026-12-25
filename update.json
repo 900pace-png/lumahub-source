@@ -1,17 +1,21 @@
 {
-  "version": "1.3.85",
-  "build": 287,
-  "size": 6448403,
-  "sha256": "e50e99c989dd5ed2e11bbdcbf33d7217689e16beedb57019218fc598115e5af9",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.85_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.85/LumaHub_v1.3.85_personal.ipa",
-  "changelog": "修复下载卡尾 90%+ 0B/s、软件源图标加载不了",
-  "fullChangelog": "下载卡尾修复：逐片看门狗（单片卡住只重下该片）、分片只走支持 Range 的 fastly 线、尾片更细；软件源图标走中继加载，国内直连也能出图。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.86",
+  "build": 288,
+  "size": 6461151,
+  "sha256": "a896a8fa8c2c3f2e7409cbe74618973bb35bd8785f84fd3b7fef19942558f88b",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.86_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.86/LumaHub_v1.3.86_personal.ipa",
+  "changelog": "多线同时分片下载、后台下载、回前台保持当前页",
+  "fullChangelog": "下载多镜像同时领片（fastly/raw/gh-proxy/GitHub，快线多领、慢线换线），图标失败换线，预连接提速；切后台/锁屏继续下载，回前台进度不断、保持当前页不重载。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.85_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.85/LumaHub_v1.3.85_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.86_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.86_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.86_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.86_personal.ipa",
+    "https://gh-proxy.com/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.86/LumaHub_v1.3.86_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.86/LumaHub_v1.3.86_personal.ipa"
   ]
 }
