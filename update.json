@@ -1,13 +1,13 @@
 {
-  "version": "1.3.69",
-  "build": 271,
-  "size": 6439482,
-  "sha256": "811afef102b8204cbdb70473c71be61f5e619a505e5a8f5eefb6b73239942ecb",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.69_personal.ipa",
+  "version": "1.3.70",
+  "build": 272,
+  "size": 6439481,
+  "sha256": "cd338da3630204ea03d01a18082ee116ad056765655568155883533b9f9423dd",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.70_personal.ipa",
   "changelog": "测试更新",
   "fullChangelog": "测试更新弹窗走自有中继。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-25 15:17:53",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.69/LumaHub_v1.3.69_personal.ipa"
+  "releaseDate": "2026-12-25 15:22:53",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.70/LumaHub_v1.3.70_personal.ipa"
 }
