@@ -1,21 +1,21 @@
 {
-  "version": "1.4.04",
-  "build": 306,
-  "size": 6631910,
-  "sha256": "afbb6674545f70482e0c7aece17c4cb7d9bfe45166648124f3ccf0d0e61a2422",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.04_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.04/LumaHub_v1.4.04_personal.ipa",
-  "changelog": "UDID本地获取不走服务器",
-  "fullChangelog": "UDID描述文件本地生成、系统回传本机保存，不再走服务器，修安装卡正在安装。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.4.05",
+  "build": 307,
+  "size": 6640386,
+  "sha256": "7c9bbcab7ac98660bd50c62aff2cf3db9ddf8e6734ffb71b61ea24b0ea1e4d04",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.05_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.05/LumaHub_v1.4.05_personal.ipa",
+  "changelog": "防注入启动全屏锁定+UDID本地获取",
+  "fullChangelog": "注入dylib/deb后启动即全屏锁定关不掉，含加入QQ群/TG频道按钮；主程序加载命令扫描，弱注入也拦。UDID本地获取不走服务器。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
-  "releaseDate": "2026-12-26",
+  "releaseDate": "2026-12-27",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.04_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.04_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.04_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.04_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.04/LumaHub_v1.4.04_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.04/LumaHub_v1.4.04_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.05_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.05_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.05_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.05_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.05/LumaHub_v1.4.05_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.05/LumaHub_v1.4.05_personal.ipa"
   ]
 }
