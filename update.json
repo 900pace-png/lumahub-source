@@ -1,21 +1,21 @@
 {
-  "version": "1.3.98",
-  "build": 300,
-  "size": 6482958,
-  "sha256": "190cfcdc498cdc7d31346f1ea03d23e91287432dee5b1155434156ee27fb408f",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.98_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.98/LumaHub_v1.3.98_personal.ipa",
-  "changelog": "夸克/UC登录滑块验证修复",
-  "fullChangelog": "夸克/UC网页登录滑块：去掉CSS zoom缩放改原生缩放贴合屏宽，滑块区防页面滚动抢拖动，关边缘返回手势，滑块轨迹完整。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.99",
+  "build": 301,
+  "size": 6490506,
+  "sha256": "88ef55f4b5bbce3c5521a7bfa0e0749c58b864f088dd0839551f9b3ae673294a",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.99_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.99/LumaHub_v1.3.99_personal.ipa",
+  "changelog": "夸克扫码登录绕开滑块验证",
+  "fullChangelog": "夸克登录改原生扫码：官方接口取二维码，保存到相册用夸克App扫码确认，自动保存登录，不再进网页滑滑块。网页登录保留备用，去掉滑块注入与程序缩放。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.98_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.98_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.98_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.98_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.98/LumaHub_v1.3.98_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.98/LumaHub_v1.3.98_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.99_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.99_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.99_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.99_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.99/LumaHub_v1.3.99_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.99/LumaHub_v1.3.99_personal.ipa"
   ]
 }
