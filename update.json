@@ -1,21 +1,21 @@
 {
-  "version": "1.4.01",
-  "build": 303,
-  "size": 6481800,
-  "sha256": "19ab24849340a224da6574e2cc88ecd5bdaaa75186237848c37c00fef6960d3b",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.01_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.01/LumaHub_v1.4.01_personal.ipa",
-  "changelog": "网盘登录改回之前的网页登录",
-  "fullChangelog": "网盘登录改回自有 UI 之前一模一样的网页登录，去掉之后所有登录改动。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.4.02",
+  "build": 304,
+  "size": 6499269,
+  "sha256": "26bea5fc0ba259c8d1728f8a4fc10487fa99e86cbe513df4e15d565c3620b34d",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.02_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.02/LumaHub_v1.4.02_personal.ipa",
+  "changelog": "网盘四方式登录：短信/账号密码/网页/手动",
+  "fullChangelog": "照文析走法：四方式框架按平台默认，夸克短信真接口（滑块独立官方页），蓝奏/PikPak账号密码接口，网页手动兜底，凭据统一喂解析。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.01_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.01_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.01_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.01_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.01/LumaHub_v1.4.01_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.01/LumaHub_v1.4.01_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.02_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.02_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.02_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.02_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.02/LumaHub_v1.4.02_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.02/LumaHub_v1.4.02_personal.ipa"
   ]
 }
