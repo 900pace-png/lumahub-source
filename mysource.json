@@ -7,11 +7,11 @@
     {
       "name": "LumaHub",
       "bundleIdentifier": "com.filefish.lumahub",
-      "version": "1.4.00",
+      "version": "1.4.01",
       "versionDate": "2026-12-26T20:56:00+08:00",
-      "size": 6490588,
+      "size": 6481800,
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.00_personal.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.01_personal.ipa",
       "localizedDescription": "LumaHub 官方版，支持软件内在线更新",
       "category": "工具"
     },
