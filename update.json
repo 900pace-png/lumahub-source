@@ -1,21 +1,21 @@
 {
-  "version": "1.3.93",
-  "build": 295,
-  "size": 6502867,
-  "sha256": "33759572b8da7c37e70c7eba85626f64a780f64d090c5d5b8dfe4b7300ece77f",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.93_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.93/LumaHub_v1.3.93_personal.ipa",
-  "changelog": "网盘验证码真发送确认、扫码自有UI二维码、按平台区分登录",
-  "fullChangelog": "网盘登录真接：夸克/UC/迅雷验证码真填号点获取，页面倒计时或短信接口成功才开始倒计时，不再假发送；滑块时露网页且手机号已填好。扫码改自有UI显示二维码：夸克/UC接口取码轮询换登录态，迅雷设备码取码轮询换令牌，不露整个网页、不再白屏。登录按平台区分：手机号平台默认验证码，PikPak邮箱密码/谷歌，账号类默认账号密码。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.94",
+  "build": 296,
+  "size": 6502794,
+  "sha256": "4fde8aa3c4b965be94f509d2e2d65f072c386c45004736b148737a0d05a0f683",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.94_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.94/LumaHub_v1.3.94_personal.ipa",
+  "changelog": "下载连接数拉满，小包也多线分片",
+  "fullChangelog": "下载连接数拉满：去掉按文件大小封顶连接数，6.5MB更新包从4连接提到64连接多线同时分片；小包分片细到64KB、512KB以上就分片，不再单连接慢慢下。包下载直连GitHub/jsDelivr原线，不经中继。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.93_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.93_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.93_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.93_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.93/LumaHub_v1.3.93_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.93/LumaHub_v1.3.93_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.94_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.94_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.94_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.94_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.94/LumaHub_v1.3.94_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.94/LumaHub_v1.3.94_personal.ipa"
   ]
 }
