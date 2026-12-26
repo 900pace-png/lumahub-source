@@ -1,21 +1,21 @@
 {
-  "version": "1.4.07",
-  "build": 309,
-  "size": 6642767,
-  "sha256": "81cf48905f43e9290ab09c46ac9dd709b6828e3ab16cd69e335a39f5b7f34e2f",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.07_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.07/LumaHub_v1.4.07_personal.ipa",
-  "changelog": "UDID描述文件修复+安装引擎线路隐藏",
-  "fullChangelog": "UDID改签名描述文件线优先（自有回调国内坏入口致未知错误），本地线兜底，结果轮询保存。\n安装引擎页只显示引擎名和延迟，不写线路地址。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.4.08",
+  "build": 310,
+  "size": 6384451,
+  "sha256": "af8e73c3fdad04a75961574295ec5304c5ca520d16094b80e6a691064ad0ce91",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.08_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.08/LumaHub_v1.4.08_personal.ipa",
+  "changelog": "UDID修复+线路隐藏+资源加密+图标去重",
+  "fullChangelog": "UDID改签名描述文件线优先，本地线兜底，结果轮询保存。\n安装引擎页只显示引擎名和延迟。\n包内资源加密合并进主程序，图标去重合并只留一份。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-27",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.07_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.07_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.07_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.07_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.07/LumaHub_v1.4.07_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.07/LumaHub_v1.4.07_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.08_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.08_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.08_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.4.08_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.4.08/LumaHub_v1.4.08_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.4.08/LumaHub_v1.4.08_personal.ipa"
   ]
 }
