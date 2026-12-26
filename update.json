@@ -1,21 +1,21 @@
 {
-  "version": "1.3.88",
-  "build": 290,
-  "size": 6473161,
-  "sha256": "cd86e25741b348bbce39cdde1d4138ee22ebdf504528944a52dfa14b70080403",
-  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.88_personal.ipa",
-  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.88/LumaHub_v1.3.88_personal.ipa",
-  "changelog": "签名五处修复+App多开真修",
-  "fullChangelog": "写入真UDID；越狱依赖扫新注入库；版本限制改Mach-O最低版本；仅修改配置多开与注入加加载命令生效；App多开预处理改主包与扩展包名、AppGroup/钥匙串同步、签后回读校验。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
+  "version": "1.3.89",
+  "build": 291,
+  "size": 6478091,
+  "sha256": "34622a23327ccd86b87ce376d9e49dd45353276d592ed914d9703bf89473df40",
+  "downloadURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.89_personal.ipa",
+  "downloadURL2": "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.89/LumaHub_v1.3.89_personal.ipa",
+  "changelog": "App多开选数量+数字后缀",
+  "fullChangelog": "打开App多开展开选择：生成数量1-5个连续签，名字后缀改数字1/2/3/4/5且可选择加不加，包名后缀.1/.2…，文件名带序号不覆盖。\n签名时保留 PlugIns，不要勾「移除所有插件 App」。",
   "force": false,
   "minBuild": 85,
   "releaseDate": "2026-12-26",
   "downloadURLs": [
-    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.88_personal.ipa",
-    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.88_personal.ipa",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.88_personal.ipa",
-    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.88_personal.ipa",
-    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.88/LumaHub_v1.3.88_personal.ipa",
-    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.88/LumaHub_v1.3.88_personal.ipa"
+    "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.3.89_personal.ipa",
+    "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.89_personal.ipa",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.89_personal.ipa",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/900pace-png/lumahub-source/main/releases/LumaHub_v1.3.89_personal.ipa",
+    "https://edgeone.gh-proxy.org/https://github.com/900pace-png/lumahub-source/releases/download/v1.3.89/LumaHub_v1.3.89_personal.ipa",
+    "https://github.com/900pace-png/lumahub-source/releases/download/v1.3.89/LumaHub_v1.3.89_personal.ipa"
   ]
 }
