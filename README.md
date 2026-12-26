@@ -1,5 +1,7 @@
 # LumaHub
 
+**简体中文** · [English](README.en.md)
+
 ### 签名只是开始。找资源、网盘解析、多开、清理和图集，也在同一个工具箱里。
 
 **LumaHub 是一款面向 iPhone 的液态玻璃超级工具箱。**它以证书签名为核心，把资源订阅、网盘解析、应用多开、缓存清理与图集管理整合到同一套界面中，减少在多个工具之间反复切换、重复导入和重新配置的成本。
@@ -13,12 +15,12 @@
 
 **最新版本：v1.4.09（build 311）· 未签名 IPA · iOS 15+ · 6.1 MB**
 
-- **国内推荐（jsDelivr 加速）**：[LumaHub_v1.4.09_personal.ipa](https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.09_personal.ipa)
+- **jsDelivr CDN 镜像**：[LumaHub_v1.4.09_personal.ipa](https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/releases/LumaHub_v1.4.09_personal.ipa)
 - **GitHub Release**：[v1.4.09](https://github.com/900pace-png/lumahub-source/releases/tag/v1.4.09) · [直链下载](https://github.com/900pace-png/lumahub-source/releases/download/v1.4.09/LumaHub_v1.4.09_personal.ipa)
 
 SHA-256：`ebe7bd8981ef4ee1eb4689c9fdcaf25f75bdb0471fcc544f817696abcd329efc`
 
-下载后用你自己的证书签名安装，**保留 PlugIns，不要勾选“移除所有插件 App”**。已安装旧版的用户在软件内即可在线更新，无需重新下载。
+下载后用你自己的证书签名安装，**保留 PlugIns，不要勾选“移除所有插件 App”**。已安装旧版的用户在软件内即可在线更新，无需重新下载。**全球可用**：下载与更新走全球镜像多线分片，不绑定任何地区，哪里都能用。
 
 ---
 
@@ -74,14 +76,14 @@ LumaHub 的目标不是再做一个换皮签名器，而是把这条完整链路
 - **dylib / deb 注入**：支持弱注入，substrate 相关依赖自动带入并改写；
 - **多条安装引擎自动竞速**：按可用性与速度选择线路，线路地址不在界面中暴露。
 
-### 5. 下载为国内网络而设计
+### 5. 下载为速度而设计，全球可用
 
 - 软件源、图标与安装包直读原始线路，不经中继转发大文件；
 - 多镜像同时分片下载，连接数拉满；
 - 支持后台下载，锁屏不中断；
 - 下载完成后自动进入未签名列表，接着就能签名。
 
-服务器只承担更新清单、解锁校验等轻量请求；大文件不绕路，这是 LumaHub 对国内直连速度的基本原则。
+服务器只承担更新清单、解锁校验等轻量请求；大文件不绕路。线路不绑定任何地区，全球哪里都能用，哪条镜像快就走哪条。
 
 ### 6. 更新不离开软件，一张卡走完
 
@@ -108,7 +110,7 @@ LumaHub 的界面不是简单套用毛玻璃效果：
 
 ## 与常见工具的定位差异
 
-不同工具解决的问题并不相同。LumaHub 不试图替代所有方案，而是专注于“证书签名 + 国内玩机日常”这一条完整链路。
+不同工具解决的问题并不相同。LumaHub 不试图替代所有方案，而是专注于“证书签名 + 玩机日常”这一条完整链路。
 
 | 能力 | LumaHub | 证书签名工具（如 Feather / KSign / RyukSign / NexStore） | Apple ID 侧载工具（如 AltStore / SideStore / openSSS / Signer） |
 | --- | --- | --- | --- |
