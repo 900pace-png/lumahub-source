@@ -269,6 +269,17 @@
       "category": "工具"
     },
     {
+      "name": "Orca AI 遥控",
+      "bundleIdentifier": "com.thm.orcaios",
+      "version": "0.2.0",
+      "versionDate": "2026-12-25T12:51:23+08:00",
+      "size": 20685408,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Orca_0.2.0_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Orca_0.2.0.ipa",
+      "localizedDescription": "Orca iOS 0.2.0\n手机上遥控电脑里的 AI 编程助手：和 Orca 桌面端配对后，在 iPhone 上看智能体干活、发指令、看终端、审代码改动，关掉 App 也能收到通知。门槛：iOS 26+，未越狱自签可装，免费；但必须先在电脑上装 Orca 桌面端，没电脑端单独装没用。官方包 huami1314/orca-ios。",
+      "category": "工具"
+    },
+    {
       "name": "3106",
       "bundleIdentifier": "com.qingtang.3106",
       "version": "3.2.13",
@@ -332,6 +343,17 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_HDmanager-0.7.3.ipa",
       "localizedDescription": "HDManager 0.7.3\n应用数据管理+备份+按应用清缓存，hotd0g 沙盒逃逸，未越狱可用。\n门槛：iOS 16+，免费开源，证书自签。",
+      "category": "工具"
+    },
+    {
+      "name": "MitmCat 免证书抓包",
+      "bundleIdentifier": "sb.moe.mitmcat",
+      "version": "1.1.1",
+      "versionDate": "2026-12-24T22:16:15+08:00",
+      "size": 4467354,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/MitmCat_1.1.1_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/MitmCat_1.1.1.ipa",
+      "localizedDescription": "MitmCat 免证书抓包 1.1.1\n黑科技抓包：不用装/信任 CA 证书，直接在手机上看 App 和 Safari 的 HTTP/HTTPS 请求（地址、请求头、返回内容）。靠 iOS 证书校验漏洞，iOS 27.3.1 已修复，27.0.1 还能用。门槛：iOS 16+，未越狱可签，但证书必须带 Network Extension（packet-tunnel）权限，免费 Apple ID 不行；微信小程序等自带加密的抓不到。免费开源，官方包 missuo/MitmCat。",
       "category": "工具"
     },
     {
