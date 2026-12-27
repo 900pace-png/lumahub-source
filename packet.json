@@ -5,6 +5,39 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "iAppVM 应用测试容器",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "version": "3.8.47",
+      "versionDate": "2026-12-27T10:21:34+08:00",
+      "size": 17867571,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iAppVM-3.8.47-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iAppVM-3.8.47-unsigned.ipa",
+      "localizedDescription": "非越狱应用测试容器：导入已解密 IPA 独立运行、按 App 抓包分析、Frida 调试、浏览导出沙盒/SQLite/Keychain。门槛：未签名需自签，独立窗口需正确签名的 LiveProcess 扩展，导入包须已解密。2026-12-26 官方首发预览（包内版本 3.8.10）。",
+      "category": "工具"
+    },
+    {
+      "name": "Gester 系统魔改",
+      "bundleIdentifier": "com.shashwath.gester",
+      "version": "3.0.0",
+      "versionDate": "2026-12-27T10:21:34+08:00",
+      "size": 1340318,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0.ipa",
+      "localizedDescription": "沙盒逃逸改 MobileGestalt：灵动岛/息屏/充电上限/开机声/iPad模式/机型伪装/液态玻璃档位，自动备份+写后校验+一键还原。门槛：iOS 26.0-27.2 未越狱，需带 App Group 的签名；改系统前先备份。2026-12-26 官方 release（包内版本 1.0.0）。",
+      "category": "工具"
+    },
+    {
+      "name": "3uFPSync 加密包安装",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "version": "1.0.7",
+      "versionDate": "2026-12-27T10:21:34+08:00",
+      "size": 6890285,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FPSync-1.0.7-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FPSync-1.0.7-unsigned.ipa",
+      "localizedDescription": "把爱思 FairPlay 授权同步到手机，装 aid 原生加密 IPA 与 c1f2 加密包，iOS 27 无线配对免电脑。门槛：iOS 27+，未签名需自签带 VPN/App Group 权限；依赖爱思服务，接口是否还可用未核实。2026-12-25 官方 release。",
+      "category": "工具"
+    },
+    {
       "name": "Provenance 全能模拟器",
       "bundleIdentifier": "org.provenance-emu.provenance",
       "version": "3.3.0",
