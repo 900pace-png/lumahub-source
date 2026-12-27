@@ -5,6 +5,17 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "Madeira 跑Windows游戏",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "version": "0.3.19",
+      "versionDate": "2026-12-27T10:27:39+08:00",
+      "size": 437829083,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Madeira-0.3.19_icon.png",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+      "localizedDescription": "未越狱在 iPhone 上跑 Windows PC 游戏（Wine+FEX 翻译+Direct3D 转 Metal），可接 Steam/Epic/GOG。门槛：iOS 26+，需 JIT（StikDebug 或内置 StikJIT，iOS 27 可本机配对免电脑），签名保留扩展；研究项目，兼容帧率因游戏而异。2026-12-26 官方 release，包约 438MB，下载走官方 GitHub 线。",
+      "category": "工具"
+    },
+    {
       "name": "iAppVM 应用测试容器",
       "bundleIdentifier": "com.kdt.livecontainer",
       "version": "3.8.47",
