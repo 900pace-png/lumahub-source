@@ -5,6 +5,61 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "Cyanide 系统魔改",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "version": "2.0.2",
+      "versionDate": "2026-12-28T06:11:13+08:00",
+      "size": 7785199,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.2-beta3_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.2-beta3.ipa",
+      "localizedDescription": "未越狱改系统界面（Beta 3）：桌面行列/Dock 图标数、隐藏图标文字、关资源库、双击锁屏、状态栏温度等，重启后失效。门槛：本版只跑 iOS 27，15 Pro Max + 27.0.1 在官方「可试未确认」名单，未签名需自签，不用越狱/巨魔/电脑。风险：早期测试版，可能崩溃或重启，先备份、一次只开一个功能。2026-12-28 凌晨官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "lara-f2 内核工具箱",
+      "bundleIdentifier": "com.example.calk1.lara",
+      "version": "1.0.31",
+      "versionDate": "2026-12-28T03:07:23+08:00",
+      "size": 11966175,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31.ipa",
+      "localizedDescription": "未越狱系统魔改工具箱：走 Terminus 神经引擎漏洞拿内核读写，做主屏幕/状态栏魔改、文件管理、应用解密、字体替换、屏幕时间等。门槛：只支持 iOS 27.0–27.2.1 且机型+系统小版本要对上官方配置，未签名需自签，不用越狱/巨魔/电脑。风险：早期研究项目，15 Pro Max + 27.0.1 未真机确认，可能卡死或重启，先备份再试。2026-12-27 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "PancakeRestore 应用降级",
+      "bundleIdentifier": "com.alishat.PancakeRestore",
+      "version": "0.5",
+      "versionDate": "2026-12-28T00:20:16+08:00",
+      "size": 20247982,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PancakeRestore-0.5_icon.png",
+      "downloadURL": "https://github.com/alishat0/PancakeRestore/releases/download/v0.5/PancakeRestore.ipa",
+      "localizedDescription": "手机上把 App Store 应用降回旧版本：登录自己的 Apple ID 后选历史版本直接下载安装，还能看已下架的已购应用、一键重装。门槛：iOS 16+，不用越狱/巨魔/电脑，未签名需自签。注意：要在应用里登 Apple ID，苹果服务端一变登录就可能失效，只用自己的账号。2026-12-27 官方 release，包约 20MB 下载走官方 GitHub 线。",
+      "category": "工具"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "version": "0.9.94",
+      "versionDate": "2026-12-27T23:44:10+08:00",
+      "size": 4429123,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles-0.9.94_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles-0.9.94.ipa",
+      "localizedDescription": "未越狱文件管理器：看改应用数据、备份恢复、清缓存。这版删照片视频可走相册删不留缩略图，照片/音乐/铃声目录保护加强。门槛：iOS 15+，不用越狱/巨魔/电脑，未签名需自签；签名带 App Group 走 worse_query、没有走 hotd0g。2026-12-27 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "Filza Jailed 27 文件管理器",
+      "bundleIdentifier": "com.34306.filza5",
+      "version": "3.6",
+      "versionDate": "2026-12-27T22:01:13+08:00",
+      "size": 21304979,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27-3.6_icon.png",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+      "localizedDescription": "未越狱版 Filza 文件管理器：走 Terminus 内核漏洞进沙盒外，能看改应用容器和 /var 下不少目录。门槛：iOS 27.0–27.2.1（A13–A20 Pro，含 15 Pro Max 的 A17 Pro），未签名需自签，不用越狱/巨魔/电脑；包内 Filza 版本 5.0.1，系统卷仍只读。风险：改错文件会让应用闪退，动之前先备份。2026-12-27 官方 release，包约 21MB 下载走官方 GitHub 线。",
+      "category": "工具"
+    },
+    {
       "name": "Madeira 跑Windows游戏",
       "bundleIdentifier": "com.willfaust.madeora",
       "version": "0.3.19",
@@ -420,17 +475,6 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6_icon.png",
       "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6.ipa",
       "localizedDescription": "免越狱砸壳 APP 3.2.6\n\n—pxx917144686\n更新TF页历史版本",
-      "category": "工具"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.90",
-      "versionDate": "2026-12-24T13:57:46+08:00",
-      "size": 4304521,
-      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/6_WQFiles-0.9.90_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/6_WQFiles-0.9.90.ipa",
-      "localizedDescription": "📁 WQ Files：iOS 文件管理器加上了磁盘占用图\n\n🆕 更新\n•每个文件夹可以看磁盘占用饼图，点进去继续看\n•导入同名文件夹时可以合并或替换\n•文本查看器里可以搜索，WebP 等图片可以直接打开\n•提供 IPA 和巨魔 tipa，最低 iOS 15\n\n🐱 github.com/kolbicz/WQFiles",
       "category": "工具"
     },
     {
