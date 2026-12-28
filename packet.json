@@ -5,6 +5,39 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "OmniDownloader 下载器",
+      "bundleIdentifier": "com.omnidownloader.ios",
+      "version": "1.7.61",
+      "versionDate": "2026-12-28T22:00:00+08:00",
+      "size": 12045282,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/OmniDownloader-1.7.61-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/OmniDownloader-1.7.61-unsigned.ipa",
+      "localizedDescription": "多平台下载器 iOS 版：解析下载视频/文件。官方未签名包需自签，iOS 15+。2026-12 官方多平台 release v1.7.65 内 iOS 包 1.7.61。",
+      "category": "工具"
+    },
+    {
+      "name": "ALink Space",
+      "bundleIdentifier": "com.pcgger.alink.space",
+      "version": "1.1.6",
+      "versionDate": "2026-12-28T22:00:00+08:00",
+      "size": 21296621,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/ALinkSpace-1.1.6-build247_icon.png",
+      "downloadURL": "https://alinkgram.com/downloads/ALinkSpace-1.1.6-build247.ipa",
+      "localizedDescription": "ALink Space 官方侧载版。未签名需自签。包约 21MB 下载走官网线。官网最新 1.1.6 build 247。",
+      "category": "工具"
+    },
+    {
+      "name": "叠号 账号管理",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "version": "0.9.18",
+      "versionDate": "2026-12-28T17:26:25+08:00",
+      "size": 24192327,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/account-manager-ios-unsigned-0.9.18_icon.png",
+      "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.18/account-manager-ios-unsigned.ipa",
+      "localizedDescription": "多账号管理工具 iOS 版。官方未签名包需自签。包约 24MB 下载走官方 GitHub 线。2026-12-28 作者官方 release，发版频繁以最新为准。",
+      "category": "工具"
+    },
+    {
       "name": "Cyanide 系统魔改",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "version": "2.0.2",
@@ -24,6 +57,17 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31.ipa",
       "localizedDescription": "未越狱系统魔改工具箱：走 Terminus 神经引擎漏洞拿内核读写，做主屏幕/状态栏魔改、文件管理、应用解密、字体替换、屏幕时间等。门槛：只支持 iOS 27.0–27.2.1 且机型+系统小版本要对上官方配置，未签名需自签，不用越狱/巨魔/电脑。风险：早期研究项目，15 Pro Max + 27.0.1 未真机确认，可能卡死或重启，先备份再试。2026-12-27 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "IPA 解密",
+      "bundleIdentifier": "local.ipalab.app",
+      "version": "1.1.7",
+      "versionDate": "2026-12-28T01:32:00+08:00",
+      "size": 100704056,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/IPA-Decrypt-iOS-1.1.7-unsigned_icon.png",
+      "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.9/IPA-Decrypt-iOS-1.1.7-unsigned.ipa",
+      "localizedDescription": "iOS 端 IPA 解密工具。未签名需自签；真解密仍需越狱机账号凭据。包约 96MB 下载走官方 GitHub 线。2026-12-28 官方 release v1.2.9（iOS 包 1.1.7）。",
       "category": "工具"
     },
     {
@@ -60,6 +104,28 @@
       "category": "工具"
     },
     {
+      "name": "LiveContainer 容器",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "version": "nightly-20261227",
+      "versionDate": "2026-12-27T21:27:00+08:00",
+      "size": 3088770,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/LiveContainer-nightly-20261227_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/LiveContainer-nightly-20261227.ipa",
+      "localizedDescription": "免越狱应用容器：在一个应用里运行多个 IPA，不占签名名额。官方推荐 nightly（稳定版 3.8.0 已标注过期），未签名需自签；独立版需 SideStore/AltStore 配合或证书签名保留 App Group。2026-12-27 nightly。",
+      "category": "工具"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "version": "3.0.2",
+      "versionDate": "2026-12-27T21:17:00+08:00",
+      "size": 17634007,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2.ipa",
+      "localizedDescription": "未越狱系统魔改工具（Terminus/hotd0g/Splork 路线）：改系统界面与功能。支持 iOS 26.0–27.4 beta 1，未签名需自签，签名保留 App Group。风险：内核漏洞工具，先备份、一次只开一个功能。2026-12-27 官方 release。",
+      "category": "工具"
+    },
+    {
       "name": "Madeira 跑Windows游戏",
       "bundleIdentifier": "com.willfaust.madeora",
       "version": "0.3.19",
@@ -68,17 +134,6 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Madeira-0.3.19_icon.png",
       "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
       "localizedDescription": "未越狱在 iPhone 上跑 Windows PC 游戏（Wine+FEX 翻译+Direct3D 转 Metal），可接 Steam/Epic/GOG。门槛：iOS 26+，需 JIT（StikDebug 或内置 StikJIT，iOS 27 可本机配对免电脑），签名保留扩展；研究项目，兼容帧率因游戏而异。2026-12-26 官方 release，包约 438MB，下载走官方 GitHub 线。",
-      "category": "工具"
-    },
-    {
-      "name": "iAppVM 应用测试容器",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "version": "3.8.47",
-      "versionDate": "2026-12-27T10:21:34+08:00",
-      "size": 17867571,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iAppVM-3.8.47-unsigned_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iAppVM-3.8.47-unsigned.ipa",
-      "localizedDescription": "非越狱应用测试容器：导入已解密 IPA 独立运行、按 App 抓包分析、Frida 调试、浏览导出沙盒/SQLite/Keychain。门槛：未签名需自签，独立窗口需正确签名的 LiveProcess 扩展，导入包须已解密。2026-12-26 官方首发预览（包内版本 3.8.10）。",
       "category": "工具"
     },
     {
@@ -134,17 +189,6 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa",
       "localizedDescription": "Facet 0.2.6\n状态栏定制黑科技\n改运营商名/双卡显示、5G网络类型、信号格、时钟文字、电量百分比、隐藏系统图标，还有 Wallet 卡面和密码键盘主题。\niOS 26-27.4，未越狱证书侧载，不需要 App Group，免费开源。",
-      "category": "工具"
-    },
-    {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "version": "2.7.1",
-      "versionDate": "2026-12-25T19:10:11+08:00",
-      "size": 8638961,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae-v2.7.1.ipa.icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae-v2.7.1.ipa",
-      "localizedDescription": "Samae 2.7.1\n全能定制工具箱\n图标主题、动态壁纸、状态栏、分辨率、拨号主题、液态玻璃，MobileGestalt 35+开关（灵动岛/AOD/充电上限）。\niOS 26+，未越狱自签，签名保留 App Group，免费。改系统项先备份。",
       "category": "工具"
     },
     {
@@ -390,17 +434,6 @@
       "category": "工具"
     },
     {
-      "name": "IPA 解密",
-      "bundleIdentifier": "local.ipalab.app",
-      "version": "1.1.6",
-      "versionDate": "2026-12-25T10:14:46+08:00",
-      "size": 100289966,
-      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_IPA-Decrypt-iOS-1.1.6-unsigned_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_IPA-Decrypt-iOS-1.1.6-unsigned.ipa",
-      "localizedDescription": "IPA-Decrypt iOS 1.1.6 砸壳解密工具\n在手机上下载 App Store/TestFlight 应用（含历史版本）并导出解密 IPA，处理记录显示真实版本/大小/校验。\n门槛：iOS 16+，免费，未签名需自签；解密需先从已越狱设备取一次账号凭据（作者说明），没凭据只能下载不能解密。",
-      "category": "工具"
-    },
-    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "version": "1.3.4",
@@ -478,17 +511,6 @@
       "category": "工具"
     },
     {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "version": "1.2.0",
-      "versionDate": "2026-12-24T13:51:47+08:00",
-      "size": 7135513,
-      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/5_GestaltX_1.2.0_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/5_GestaltX_1.2.0.ipa",
-      "localizedDescription": "🔧 𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫：𝗶𝗣𝗵𝗼𝗻𝗲 与 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑器\n𝗚𝗲𝘀𝘁𝗮𝗹𝘁𝗫 是适用于 𝗶𝗣𝗵𝗼𝗻𝗲 和 𝗶𝗣𝗮𝗱 的 𝗠𝗼𝗯𝗶𝗹𝗲𝗚𝗲𝘀𝘁𝗮𝗹𝘁 编辑工具，无需越狱即可在本机修改系统功能标记，用来开启灵动岛、全天候显示、国行 𝗔𝗽𝗽𝗹𝗲 智能等隐藏能力。𝗚𝗣𝗟-𝟯.𝟬 开源，免费使用。\n\n💎 功能介绍\n• 显示：灵动岛、全天候显示、𝗛𝗗𝗥 照片、壁纸视差等显示开关\n• 设备：机型名称、充电上限、轻点唤醒、相机控制、操作按钮等\n• 智能：独立地区代码选项，国行可尝试开启 𝗔𝗽𝗽𝗹𝗲 智能与 𝗦𝗶𝗿𝗶 𝗔𝗜\n• 国行限制：解除 𝗖𝗛/𝗔 限制，可尝试解除添加 𝗲𝗦𝗜𝗠 限制\n• 𝗶𝗣𝗮𝗱：𝗔𝗽𝗽𝗹𝗲 𝗣𝗲𝗻𝗰𝗶𝗹、台前调度、𝗶𝗣𝗮𝗱 应用兼容性\n• 个性化：锁屏文字、壁纸包、𝗔𝗽𝗽 启动图、自定义通知铃声\n• 字段编辑：读取、搜索、增删改 𝗖𝗮𝗰𝗵𝗲𝗘𝘅𝘁𝗿𝗮 字段，支持导入导出 𝗽𝗹𝗶𝘀𝘁\n• 安全：写入前自动备份、写入后校验，支持逐项还原与备份恢复\n\n🆕 本次更新 𝘃𝟭.𝟮.𝟬\n• 支持范围扩展至 𝗶𝗢𝗦 𝟮𝟲.𝟬 – 𝟮𝟳.𝟰 𝗯𝗲𝘁𝗮，适配最新系统\n",
-      "category": "工具"
-    },
-    {
       "name": "MLoc",
       "bundleIdentifier": "com.huami.mloc",
       "version": "1.4",
@@ -497,6 +519,94 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3_MLoc_1.4.ipa",
       "localizedDescription": "🌍 全局虚拟定位 MLoc 1.4\n\n• 基于 CVE-2026-114015 的 MITM 下发本机定位\n• 不会被判定为模拟定位\n• 支持 iOS / iPadOS 26.0 – 27.3；27.3.1 已修复\n• 上游项目  wloc-ios\n\n🐱开源地址：huami1314/mloc",
+      "category": "工具"
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "version": "1.2.4",
+      "versionDate": "2026-12-23T01:32:00+08:00",
+      "size": 7142403,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltX_1.2.4_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltX_1.2.4.ipa",
+      "localizedDescription": "MobileGestalt 编辑工具：改机型标识、灵动岛、台前调度等系统字段。未签名需自签，签名保留 App Group。风险：改错字段可能白苹果，改前先在应用内备份。2026-12-23 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T12:00:00+08:00",
+      "size": 255858,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/airbeep-v3.0.8-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/airbeep-v3.0.8-unsigned.ipa",
+      "localizedDescription": "AirPods/耳机相关工具。未签名需自签，不挑证书；iOS/iPadOS 26.0–27.3 RC，需开 iCloud 云盘。2026-12-15 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "FilzaEscaped-d 文件管理器",
+      "bundleIdentifier": "com.jbjf.filzanb5",
+      "version": "5.0",
+      "versionDate": "2026-12-13T15:49:03+08:00",
+      "size": 128078650,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Filzajailed_5.0-d_icon.png",
+      "downloadURL": "https://git.jbjflab.top/admin/Filzajailed/releases/download/v5.0.0/Filzajailed_5.0-d.ipa",
+      "localizedDescription": "未越狱 Filza 5.0 开发者版（原 FilzaEscaped-d）：沙盒逃逸进应用容器，带 SSH/WebDAV。iOS 26/27.2，未签名需自签。风险：改错文件应用闪退，先备份；SSH 默认密码务必改。包约 128MB 下载走作者官方线。",
+      "category": "工具"
+    },
+    {
+      "name": "开幕 Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T21:40:42+08:00",
+      "size": 9566762,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Camlo_v1.3.5_Bilingual_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Camlo_v1.3.5_Bilingual.ipa",
+      "localizedDescription": "开屏广告/缓存管理工具（Kianuni）。未签名需自签，签名保留 App Group 才能一键直写；iOS/iPadOS 26.0–27.3 beta 1。2026-12-12 官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "iReloc 虚拟定位",
+      "bundleIdentifier": "com.ireloc.ios",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T20:20:10+08:00",
+      "size": 6845016,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iReloc-v1.1.0_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iReloc-v1.1.0.ipa",
+      "localizedDescription": "虚拟定位工具（Reloc 二次修改版）。未签名需自签，签名保留 App Group。风险：定位类工具注意账号风控。2026-12-10 作者官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "微信玻璃开关",
+      "bundleIdentifier": "com.example.wcduoglass",
+      "version": "1.0.2",
+      "versionDate": "2026-12-07T21:01:58+08:00",
+      "size": 677731,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCDuoGlass-1.0.2_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCDuoGlass-1.0.2.ipa",
+      "localizedDescription": "微信液态玻璃开关工具。仅微信 8.0.81、iOS 27.3 beta1 及以下，签名须保留 App Groups，未签名需自签。2026-12-07 作者官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "Cloudn 云盘",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "version": "1.4.2",
+      "versionDate": "2026-11-14T12:00:00+08:00",
+      "size": 9034290,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cloudn-v1.4.2_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cloudn-v1.4.2.ipa",
+      "localizedDescription": "网盘/云存储客户端。未签名需自签，iOS 17+。2026-11-14 作者官方 release。",
+      "category": "工具"
+    },
+    {
+      "name": "3105",
+      "bundleIdentifier": "com.apple.mobile.MobileHouseArrest",
+      "version": "2.0",
+      "versionDate": "2026-09-14T14:18:20+08:00",
+      "size": 4604223,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3105-2.0-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3105-2.0-unsigned.ipa",
+      "localizedDescription": "3105 工具。须企业证书签名且保留原 Bundle ID，SideStore/AltStore/LiveContainer 不支持。2026-09-14 作者官方 release v2.0。",
       "category": "工具"
     }
   ]
