@@ -5,6 +5,61 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "Cyanide 系统魔改",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "version": "2.0.6-beta5-preview3",
+      "versionDate": "2026-12-29T05:04:09+08:00",
+      "size": 7873967,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3.ipa",
+      "localizedDescription": "系统魔改工具 Beta5 预览3（2026-12-28 夜）：Terminus 内核路线，Dock/桌面布局、隐藏标签、关更新、状态栏温度、降频等。iOS 27.0–27.2.1（另支持 17.0–18.7.1、26.0–26.0.1），未签名需自签，免费。预览版可能有未知问题，先备份。",
+      "category": "工具"
+    },
+    {
+      "name": "lara-f2 内核工具箱",
+      "bundleIdentifier": "com.roooot.lara",
+      "version": "2.0.4",
+      "versionDate": "2026-12-29T04:35:38+08:00",
+      "size": 15668370,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2.ipa",
+      "localizedDescription": "系统魔改工具箱大更新（2026-12-28 夜 v2.0.4-terminus）：换 Terminus 内核核心，液态玻璃、状态栏/锁屏魔改、插件加载器、文件管理、应用解密、虚拟定位等。iOS 27.0–27.2.1，未签名需自签，免费。注意包名已换新，装新版前旧版 1.0.31 先删。内核工具可能重启/白苹果风险，先备份、一次只开一个功能。",
+      "category": "工具"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "version": "0.9.95",
+      "versionDate": "2026-12-29T04:18:21+08:00",
+      "size": 4448155,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles.ipa",
+      "localizedDescription": "未越狱文件管理器/应用数据管理/清缓存 0.9.95（2026-12-28 夜）：沙盒逃逸进应用容器，备份恢复、清缓存。iOS 15–27，未签名需自签，签名保留 App Group。删文件前看清，别动共享容器。",
+      "category": "工具"
+    },
+    {
+      "name": "Penumbra 半越狱",
+      "bundleIdentifier": "com.sociart.penumbra",
+      "version": "2.0.3",
+      "versionDate": "2026-12-29T01:08:44+08:00",
+      "size": 4638007,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3.ipa",
+      "localizedDescription": "新出的半越狱（2026-12-28 首发）：Terminus 内核读写 + Cyanide 插件层，一键激活，桌面插件、文件工具、关系统更新。iOS 27.0–27.2.1，未签名需自签，免费。官方只实测 iPhone 16 / 27.0.1，15 Pro Max 跟上游走未验证；iPad 不支持，iPhone 12 系列关了。重启就失效要重新激活。先备份。",
+      "category": "工具"
+    },
+    {
+      "name": "3uFPSync 加密包安装",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "version": "1.0.9",
+      "versionDate": "2026-12-29T01:03:14+08:00",
+      "size": 9883592,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned.ipa",
+      "localizedDescription": "手机端 FairPlay 授权同步+加密包安装 1.0.9（2026-12-28）：不用电脑、不用反复重签，装下架应用和 3u/i4 加密包，1.0.8 起双授权可互转。iOS 15+，未签名需自签并注入配套权限。注意：首次授权依赖第三方授权服务，服务不可用且设备没授权过可能进不去。",
+      "category": "工具"
+    },
+    {
       "name": "OmniDownloader 下载器",
       "bundleIdentifier": "com.omnidownloader.ios",
       "version": "1.7.61",
@@ -27,6 +82,17 @@
       "category": "工具"
     },
     {
+      "name": "Filza Jailed 27 文件管理器",
+      "bundleIdentifier": "com.34306.filza5",
+      "version": "3.8",
+      "versionDate": "2026-12-28T20:06:57+08:00",
+      "size": 21285184,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27_icon.png",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
+      "localizedDescription": "未越狱 Filza 文件管理器 3.8（2026-12-28，包内 Filza 5.0.1）：iOS 27 路线换新 Terminus 引擎，支持 iPhone 11 到 Duo、iOS 27.0–27.2.1，另支持 17.0–26.0.1。未签名需自签。作者提醒 iPhone 未亲自实测，3.8 不行就退回 3.7.3；操作受保护文件夹时别关应用。包约 21MB 下载走官方 GitHub 线。",
+      "category": "工具"
+    },
+    {
       "name": "叠号 账号管理",
       "bundleIdentifier": "com.ldjx.accountmanager",
       "version": "0.9.18",
@@ -38,25 +104,36 @@
       "category": "工具"
     },
     {
-      "name": "Cyanide 系统魔改",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "version": "2.0.2",
-      "versionDate": "2026-12-28T06:11:13+08:00",
-      "size": 7785199,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.2-beta3_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.2-beta3.ipa",
-      "localizedDescription": "未越狱改系统界面（Beta 3）：桌面行列/Dock 图标数、隐藏图标文字、关资源库、双击锁屏、状态栏温度等，重启后失效。门槛：本版只跑 iOS 27，15 Pro Max + 27.0.1 在官方「可试未确认」名单，未签名需自签，不用越狱/巨魔/电脑。风险：早期测试版，可能崩溃或重启，先备份、一次只开一个功能。2026-12-28 凌晨官方 release。",
+      "name": "AirBridge 短信转发",
+      "bundleIdentifier": "com.airbridge.ios.n6p67629k6",
+      "version": "0.4.11",
+      "versionDate": "2026-12-28T16:27:39+08:00",
+      "size": 3792880,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/AirBridge-iOS-0.4.11-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/AirBridge-iOS-0.4.11-unsigned.ipa",
+      "localizedDescription": "安卓备用机短信/验证码/通知/来电转发到 iPhone 的接收端（2026-12-28 首次带 iOS 包）：备用机放家里，出门只带 iPhone 不漏验证码。需一台安卓备用机装发送端，iOS 包未签名需自签，免费非商用。",
       "category": "工具"
     },
     {
-      "name": "lara-f2 内核工具箱",
-      "bundleIdentifier": "com.example.calk1.lara",
-      "version": "1.0.31",
-      "versionDate": "2026-12-28T03:07:23+08:00",
-      "size": 11966175,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2-1.0.31.ipa",
-      "localizedDescription": "未越狱系统魔改工具箱：走 Terminus 神经引擎漏洞拿内核读写，做主屏幕/状态栏魔改、文件管理、应用解密、字体替换、屏幕时间等。门槛：只支持 iOS 27.0–27.2.1 且机型+系统小版本要对上官方配置，未签名需自签，不用越狱/巨魔/电脑。风险：早期研究项目，15 Pro Max + 27.0.1 未真机确认，可能卡死或重启，先备份再试。2026-12-27 官方 release。",
+      "name": "Terminus 内核读写",
+      "bundleIdentifier": "com.0xjohnny.Terminus",
+      "version": "main-latest",
+      "versionDate": "2026-12-28T15:23:09+08:00",
+      "size": 2617708,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Terminus_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Terminus.ipa",
+      "localizedDescription": "官方首次发布未签名包（2026-12-28）：利用神经引擎漏洞在 iOS 27.0–27.2.1 拿到内核读写，不再靠设备档案表、运行时自己推导。不是完整越狱，没有插件商店。iPhone 15 Pro Max / 27.0.1 未在官方实测名单，能否跑通未验证。内核工具可能重启甚至丢数据，先备份再试。未签名需自签，免费。",
+      "category": "工具"
+    },
+    {
+      "name": "Terminus Demo 演示",
+      "bundleIdentifier": "com.forcequit.demo",
+      "version": "1.0",
+      "versionDate": "2026-12-28T15:23:09+08:00",
+      "size": 1334910,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Demo_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Demo.ipa",
+      "localizedDescription": "Terminus 官方演示包（2026-12-28 随 main-latest 发布）：用内核读写远程调用 SpringBoard，在桌面留一个动画覆盖层，退出应用还在。iOS 27.0–27.2.1，未签名需自签。演示性质，内核工具可能重启，先备份。",
       "category": "工具"
     },
     {
@@ -79,28 +156,6 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PancakeRestore-0.5_icon.png",
       "downloadURL": "https://github.com/alishat0/PancakeRestore/releases/download/v0.5/PancakeRestore.ipa",
       "localizedDescription": "手机上把 App Store 应用降回旧版本：登录自己的 Apple ID 后选历史版本直接下载安装，还能看已下架的已购应用、一键重装。门槛：iOS 16+，不用越狱/巨魔/电脑，未签名需自签。注意：要在应用里登 Apple ID，苹果服务端一变登录就可能失效，只用自己的账号。2026-12-27 官方 release，包约 20MB 下载走官方 GitHub 线。",
-      "category": "工具"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "version": "0.9.94",
-      "versionDate": "2026-12-27T23:44:10+08:00",
-      "size": 4429123,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles-0.9.94_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles-0.9.94.ipa",
-      "localizedDescription": "未越狱文件管理器：看改应用数据、备份恢复、清缓存。这版删照片视频可走相册删不留缩略图，照片/音乐/铃声目录保护加强。门槛：iOS 15+，不用越狱/巨魔/电脑，未签名需自签；签名带 App Group 走 worse_query、没有走 hotd0g。2026-12-27 官方 release。",
-      "category": "工具"
-    },
-    {
-      "name": "Filza Jailed 27 文件管理器",
-      "bundleIdentifier": "com.34306.filza5",
-      "version": "3.6",
-      "versionDate": "2026-12-27T22:01:13+08:00",
-      "size": 21304979,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27-3.6_icon.png",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-      "localizedDescription": "未越狱版 Filza 文件管理器：走 Terminus 内核漏洞进沙盒外，能看改应用容器和 /var 下不少目录。门槛：iOS 27.0–27.2.1（A13–A20 Pro，含 15 Pro Max 的 A17 Pro），未签名需自签，不用越狱/巨魔/电脑；包内 Filza 版本 5.0.1，系统卷仍只读。风险：改错文件会让应用闪退，动之前先备份。2026-12-27 官方 release，包约 21MB 下载走官方 GitHub 线。",
       "category": "工具"
     },
     {
@@ -145,17 +200,6 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0.ipa",
       "localizedDescription": "沙盒逃逸改 MobileGestalt：灵动岛/息屏/充电上限/开机声/iPad模式/机型伪装/液态玻璃档位，自动备份+写后校验+一键还原。门槛：iOS 26.0-27.2 未越狱，需带 App Group 的签名；改系统前先备份。2026-12-26 官方 release（包内版本 1.0.0）。",
-      "category": "工具"
-    },
-    {
-      "name": "3uFPSync 加密包安装",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "version": "1.0.7",
-      "versionDate": "2026-12-27T10:21:34+08:00",
-      "size": 6890285,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FPSync-1.0.7-unsigned_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FPSync-1.0.7-unsigned.ipa",
-      "localizedDescription": "把爱思 FairPlay 授权同步到手机，装 aid 原生加密 IPA 与 c1f2 加密包，iOS 27 无线配对免电脑。门槛：iOS 27+，未签名需自签带 VPN/App Group 权限；依赖爱思服务，接口是否还可用未核实。2026-12-25 官方 release。",
       "category": "工具"
     },
     {
