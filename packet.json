@@ -1,7 +1,9 @@
 {
   "name": "LumaHub 抓包软件源",
+  "identifier": "com.filefish.lumahub.packet",
   "subtitle": "Telegram 抓包频道自动更新",
   "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/icon_blue.png",
+  "sourceURL": "https://raw.githubusercontent.com/900pace-png/lumahub-source/main/packet.json",
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
@@ -13,7 +15,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3.ipa",
       "localizedDescription": "系统魔改工具 Beta5 预览3（2026-12-28 夜）：Terminus 内核路线，Dock/桌面布局、隐藏标签、关更新、状态栏温度、降频等。iOS 27.0–27.2.1（另支持 17.0–18.7.1、26.0–26.0.1），未签名需自签，免费。预览版可能有未知问题，先备份。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "c511250eb7bd15e1e6be02bec66dbaab1736c6047c3f6f858083d6c7ec742052",
+      "minOSVersion": "16.0"
     },
     {
       "name": "lara-f2 内核工具箱",
@@ -24,7 +28,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/lara-f2.ipa",
       "localizedDescription": "系统魔改工具箱大更新（2026-12-28 夜 v2.0.4-terminus）：换 Terminus 内核核心，液态玻璃、状态栏/锁屏魔改、插件加载器、文件管理、应用解密、虚拟定位等。iOS 27.0–27.2.1，未签名需自签，免费。注意包名已换新，装新版前旧版 1.0.31 先删。内核工具可能重启/白苹果风险，先备份、一次只开一个功能。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "944faf2427878e3bcefd4547c8ec4c5ccbfcf08ccfe42248ad0f21313cf10dc4",
+      "minOSVersion": "16.0"
     },
     {
       "name": "WQ Files",
@@ -35,7 +41,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WQFiles.ipa",
       "localizedDescription": "未越狱文件管理器/应用数据管理/清缓存 0.9.95（2026-12-28 夜）：沙盒逃逸进应用容器，备份恢复、清缓存。iOS 15–27，未签名需自签，签名保留 App Group。删文件前看清，别动共享容器。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "c177e098789f6c333f48a929fab64077e063db19c89006408602aeeef2a2d509",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Penumbra 半越狱",
@@ -46,7 +54,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3.ipa",
       "localizedDescription": "新出的半越狱（2026-12-28 首发）：Terminus 内核读写 + Cyanide 插件层，一键激活，桌面插件、文件工具、关系统更新。iOS 27.0–27.2.1，未签名需自签，免费。官方只实测 iPhone 16 / 27.0.1，15 Pro Max 跟上游走未验证；iPad 不支持，iPhone 12 系列关了。重启就失效要重新激活。先备份。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "d576c5e573cf4acb78bd240a2c4f83ff5a9decac0146f8bc44692f8d8fe45e79",
+      "minOSVersion": "16.0"
     },
     {
       "name": "3uFPSync 加密包安装",
@@ -57,7 +67,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned.ipa",
       "localizedDescription": "手机端 FairPlay 授权同步+加密包安装 1.0.9（2026-12-28）：不用电脑、不用反复重签，装下架应用和 3u/i4 加密包，1.0.8 起双授权可互转。iOS 15+，未签名需自签并注入配套权限。注意：首次授权依赖第三方授权服务，服务不可用且设备没授权过可能进不去。",
-      "category": "工具"
+      "category": "工具",
+      "minOSVersion": "15.0",
+      "sha256": "8cf0f70929889e68c4c13bb6dc424536ba78160e431ea7f67268d153077a73b1"
     },
     {
       "name": "OmniDownloader 下载器",
@@ -68,7 +80,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/OmniDownloader-1.7.61-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/OmniDownloader-1.7.61-unsigned.ipa",
       "localizedDescription": "多平台下载器 iOS 版：解析下载视频/文件。官方未签名包需自签，iOS 15+。2026-12 官方多平台 release v1.7.65 内 iOS 包 1.7.61。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "373ee83b1b76e26e73ed5bd4a90d833560e47ba418964d844cfc6c1f179fe838",
+      "minOSVersion": "15.0"
     },
     {
       "name": "ALink Space",
@@ -79,7 +93,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/ALinkSpace-1.1.6-build247_icon.png",
       "downloadURL": "https://alinkgram.com/downloads/ALinkSpace-1.1.6-build247.ipa",
       "localizedDescription": "ALink Space 官方侧载版。未签名需自签。包约 21MB 下载走官网线。官网最新 1.1.6 build 247。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "4f6caf3e16383247d0dbe7427f88fb980cc0ce7a8bad558f7f4e448a83dd03af",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Filza Jailed 27 文件管理器",
@@ -90,7 +106,8 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27_icon.png",
       "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
       "localizedDescription": "未越狱 Filza 文件管理器 3.8（2026-12-28，包内 Filza 5.0.1）：iOS 27 路线换新 Terminus 引擎，支持 iPhone 11 到 Duo、iOS 27.0–27.2.1，另支持 17.0–26.0.1。未签名需自签。作者提醒 iPhone 未亲自实测，3.8 不行就退回 3.7.3；操作受保护文件夹时别关应用。包约 21MB 下载走官方 GitHub 线。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "712a5aad3a2bfee36efd0b733aca19486aefacb045d21c8d9f274d0e6df1fea5"
     },
     {
       "name": "叠号 账号管理",
@@ -101,7 +118,8 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/account-manager-ios-unsigned-0.9.18_icon.png",
       "downloadURL": "https://github.com/ldjx7/multi-agent-account-manager/releases/download/v0.9.18/account-manager-ios-unsigned.ipa",
       "localizedDescription": "多账号管理工具 iOS 版。官方未签名包需自签。包约 24MB 下载走官方 GitHub 线。2026-12-28 作者官方 release，发版频繁以最新为准。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "9e1a9ddb29e134ce88bdd07f46f325cc570b351c0617b048cbaca8df74774ebe"
     },
     {
       "name": "AirBridge 短信转发",
@@ -112,7 +130,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/AirBridge-iOS-0.4.11-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/AirBridge-iOS-0.4.11-unsigned.ipa",
       "localizedDescription": "安卓备用机短信/验证码/通知/来电转发到 iPhone 的接收端（2026-12-28 首次带 iOS 包）：备用机放家里，出门只带 iPhone 不漏验证码。需一台安卓备用机装发送端，iOS 包未签名需自签，免费非商用。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "6c580b804f615496c836b0aa29f03c6d8ecfdc337f36d06f28858a3b12bd526c",
+      "minOSVersion": "16.0"
     },
     {
       "name": "Terminus 内核读写",
@@ -123,7 +143,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Terminus_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Terminus.ipa",
       "localizedDescription": "官方首次发布未签名包（2026-12-28）：利用神经引擎漏洞在 iOS 27.0–27.2.1 拿到内核读写，不再靠设备档案表、运行时自己推导。不是完整越狱，没有插件商店。iPhone 15 Pro Max / 27.0.1 未在官方实测名单，能否跑通未验证。内核工具可能重启甚至丢数据，先备份再试。未签名需自签，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "69d93b69347ce9f2597717a7448760fa2a5352e342fb4a7c72aee9d5c2e2a37c",
+      "minOSVersion": "27.0"
     },
     {
       "name": "Terminus Demo 演示",
@@ -134,7 +156,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Demo_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Demo.ipa",
       "localizedDescription": "Terminus 官方演示包（2026-12-28 随 main-latest 发布）：用内核读写远程调用 SpringBoard，在桌面留一个动画覆盖层，退出应用还在。iOS 27.0–27.2.1，未签名需自签。演示性质，内核工具可能重启，先备份。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "ffcb2a21b463e896f9baa1dc365fd3e23cdfd47cad97878fc542ffd41fd07547",
+      "minOSVersion": "27.0"
     },
     {
       "name": "IPA 解密",
@@ -145,7 +169,8 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/IPA-Decrypt-iOS-1.1.7-unsigned_icon.png",
       "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.9/IPA-Decrypt-iOS-1.1.7-unsigned.ipa",
       "localizedDescription": "iOS 端 IPA 解密工具。未签名需自签；真解密仍需越狱机账号凭据。包约 96MB 下载走官方 GitHub 线。2026-12-28 官方 release v1.2.9（iOS 包 1.1.7）。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "58798e395bef2be6e10f70557e7db9a6fde9d23c7b9b57eb79c1731124a44733"
     },
     {
       "name": "PancakeRestore 应用降级",
@@ -156,7 +181,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PancakeRestore-0.5_icon.png",
       "downloadURL": "https://github.com/alishat0/PancakeRestore/releases/download/v0.5/PancakeRestore.ipa",
       "localizedDescription": "手机上把 App Store 应用降回旧版本：登录自己的 Apple ID 后选历史版本直接下载安装，还能看已下架的已购应用、一键重装。门槛：iOS 16+，不用越狱/巨魔/电脑，未签名需自签。注意：要在应用里登 Apple ID，苹果服务端一变登录就可能失效，只用自己的账号。2026-12-27 官方 release，包约 20MB 下载走官方 GitHub 线。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "ae6123c4ee6dc8f5b2cb6eb08cbaa9a8ab3ec3337d2ef3602ced3f63bb1c0fff",
+      "minOSVersion": "16"
     },
     {
       "name": "LiveContainer 容器",
@@ -167,7 +194,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/LiveContainer-nightly-20261227_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/LiveContainer-nightly-20261227.ipa",
       "localizedDescription": "免越狱应用容器：在一个应用里运行多个 IPA，不占签名名额。官方推荐 nightly（稳定版 3.8.0 已标注过期），未签名需自签；独立版需 SideStore/AltStore 配合或证书签名保留 App Group。2026-12-27 nightly。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "570c765bc127c096f83a90967de38eb066e29d158404fc2b4572d51c01726e85",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Samae",
@@ -178,7 +207,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2.ipa",
       "localizedDescription": "未越狱系统魔改工具（Terminus/hotd0g/Splork 路线）：改系统界面与功能。支持 iOS 26.0–27.4 beta 1，未签名需自签，签名保留 App Group。风险：内核漏洞工具，先备份、一次只开一个功能。2026-12-27 官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "1b9e6afa5c416058c84c9e667a835ea2459fbebf0d85d463394d39de145bf7bc",
+      "minOSVersion": "26.0"
     },
     {
       "name": "Madeira 跑Windows游戏",
@@ -189,7 +220,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Madeira-0.3.19_icon.png",
       "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
       "localizedDescription": "未越狱在 iPhone 上跑 Windows PC 游戏（Wine+FEX 翻译+Direct3D 转 Metal），可接 Steam/Epic/GOG。门槛：iOS 26+，需 JIT（StikDebug 或内置 StikJIT，iOS 27 可本机配对免电脑），签名保留扩展；研究项目，兼容帧率因游戏而异。2026-12-26 官方 release，包约 438MB，下载走官方 GitHub 线。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "9a9fe8d870c0207148cbb59c0a7c5c34cf8f0eb70f018c8b9153d5bff4ff4d38",
+      "minOSVersion": "26"
     },
     {
       "name": "Gester 系统魔改",
@@ -200,7 +233,8 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Gester-3.0.0.ipa",
       "localizedDescription": "沙盒逃逸改 MobileGestalt：灵动岛/息屏/充电上限/开机声/iPad模式/机型伪装/液态玻璃档位，自动备份+写后校验+一键还原。门槛：iOS 26.0-27.2 未越狱，需带 App Group 的签名；改系统前先备份。2026-12-26 官方 release（包内版本 1.0.0）。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "57e80e70690b768aee989bfbaba1db93929a540f8c793315574748536198547a"
     },
     {
       "name": "Provenance 全能模拟器",
@@ -209,9 +243,11 @@
       "versionDate": "2026-12-26T02:07:45+08:00",
       "size": 1076407494,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/Provenance_3.3.0_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/Provenance-3.3.0-iOS.ipa",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
       "localizedDescription": "🎮 Provenance 3.3.0 全能复古模拟器（约 1GB 大包）\n\n• 60+ 主机系统：NES/SNES/N64/GBA/PS1/世嘉/街机等，内置上百个模拟核心\n• iCloud 同步 ROM、存档、BIOS 和封面\n• 支持手柄、控制器皮肤、RetroAchievements 成就\n• 原生 iOS 界面，支持即时存档和视频滤镜\n• 游戏 ROM 和 BIOS 需自备，包内不含游戏\n\n系统要求：iOS 16.0+，未越狱可签，未签名包用 LumaHub 签名安装；包约 1GB，下载和签名请留足空间\n🐱开源地址：Provenance-Emu/Provenance（官方包）",
-      "category": "游戏"
+      "category": "游戏",
+      "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
+      "minOSVersion": "16.0"
     },
     {
       "name": "地铁跑酷",
@@ -222,7 +258,8 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/9_7.09.0___icon.png",
       "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/9_7.09.0__.ipa",
       "localizedDescription": "✅地铁跑酷  7.09.0  更新\n\n✅无敌状态\n✅无限跳跃和滑板\n✅解锁全部人物、滑板、背饰\n✅十倍得分\n✅无视任何障碍物\n✅修复证书闪退问题\n✅巨魔或者 证书签名安装软件\n\n🏷️#地铁跑酷 #游戏\n\n❇️ 资源频道               💬交流群组",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "9db2c3bf2a9bd07ebb6905713f99334cd74616515b4b9c85c69aadecf976e1fd"
     },
     {
       "name": "Facet",
@@ -233,7 +270,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa",
       "localizedDescription": "Facet 0.2.6\n状态栏定制黑科技\n改运营商名/双卡显示、5G网络类型、信号格、时钟文字、电量百分比、隐藏系统图标，还有 Wallet 卡面和密码键盘主题。\niOS 26-27.4，未越狱证书侧载，不需要 App Group，免费开源。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
+      "minOSVersion": "16.0"
     },
     {
       "name": "Regitela",
@@ -244,7 +283,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Regitela_1.1.1.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Regitela_1.1.1.ipa",
       "localizedDescription": "Regitela 1.1.1\n改地区代码专长\n改销售地区（美版/日版/国行等14国，重启生效可还原）+监管模式开关+容器文件浏览。\niOS 27.0-27.2 功能全开，未越狱自签，签名保留 App Group，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9",
+      "minOSVersion": "17.0"
     },
     {
       "name": "Placard",
@@ -255,7 +296,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/placard.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/placard-v2.0.3-unsigned.ipa",
       "localizedDescription": "Placard 2.0.3\n动态壁纸制作\nPosterBoard 壁纸浏览/制作/安装，导入 .tendies，12秒视频做锁屏壁纸，中英文界面。\niOS 26-27，未越狱自签，签名保留 App Group，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "eeec5ab5063477d1f65b3835eb4ebabb2186ad766d84ae7f5e610b50dcc23f83",
+      "minOSVersion": "26.0"
     },
     {
       "name": "GestaltEdit",
@@ -266,7 +309,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/icons/gestaltedit.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltEdit-v3.0.4-adhoc.ipa",
       "localizedDescription": "GestaltEdit 3.0.4\nMobileGestalt 编辑器\nSiri AI/灵动岛/显示功能预设+全字段编辑+备份还原。\niOS 27+，未越狱自签，签名保留插件和 App Group，免费。改前先备份。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "1c6aac943c8aff50d55bdd7b0d9cf5797006e8995576cd8926a7a3038f720553",
+      "minOSVersion": "26.0"
     },
     {
       "name": "Erosion-CN",
@@ -277,7 +322,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Erosion_v1.0.19_Bilingual.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Erosion_v1.0.19_Bilingual.ipa",
       "localizedDescription": "Erosion-CN 1.0.19\nMobileGestalt 工具箱中文版\n国行 Apple 智能/eSIM/FaceTime 开关、壁纸、拨号主题、容器文件浏览，防白苹果加固。\niOS 27.0-27.2 全功能，未越狱自签保留 App Group，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1",
+      "minOSVersion": "26.0"
     },
     {
       "name": "KAMUI 神威",
@@ -288,7 +335,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/KAMUI-2.5.2.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/KAMUI-2.5.2.ipa",
       "localizedDescription": "KAMUI 神威 2.5.2\n轻量 MobileGestalt 编辑器\n灵动岛/AOD/开机音/充电上限等预设+字段编辑+壁纸+容器浏览，自动备份原文件。\niOS 26-27.2，未越狱自签保留 App Group，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "8d09bd3abbbe9a4e405a899495ff2c9da6f6ca00da1cae4cccc7e1e5785af5bd",
+      "minOSVersion": "14.0"
     },
     {
       "name": "WCLab 微信实验室",
@@ -299,7 +348,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCLab_2.0.5.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCLab_2.0.5.ipa",
       "localizedDescription": "WCLab 微信实验室 2.0.5\n微信灰度实验开关\n不注入不重签微信，直接开关液态玻璃、彩蛋、启动图、铃声等微信实验功能。\niOS 16+，实测 27.0.1 可用，证书侧载，免费。改缓存有风险，谨慎使用。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "ae1d382f9bdc17d9e963eceb92f25a81b8b1e06cac899828ff07e2ae27fe8c4d",
+      "minOSVersion": "16.0"
     },
     {
       "name": "XHSNative 小红书液态玻璃",
@@ -310,7 +361,8 @@
       "iconURL": "",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/XHSNative-1.9.dylib",
       "localizedDescription": "XHSNative 小红书液态玻璃 1.9\ndylib 插件，注入目标：小红书\n给小红书加液态玻璃界面+图文/视频无水印保存。把 dylib 注入砸壳小红书 IPA 再自签。\n免费开源。",
-      "category": "插件"
+      "category": "插件",
+      "sha256": "fe068e58410b3e23374a7c18345d8b679591ebada09f976092065be39c83fb13"
     },
     {
       "name": "iosdm 下载器",
@@ -321,7 +373,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iosdm-iPhone.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iosdm-iPhone.ipa",
       "localizedDescription": "iosdm 下载器 1.0\n轻量多线程下载器\n断点续传，支持迅雷链/磁力/BT 和 MEGA、蓝奏等网盘直链解析，自动跟随代理分流。\niOS 15+，未越狱自签，免费，包很小。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "e09957b6f94354ff0932db25cc10c5ff74c9e895de90c976d8196fa6b261c2ac",
+      "minOSVersion": "15.0"
     },
     {
       "name": "取件通 PickupCodes",
@@ -332,7 +386,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PickupCodes-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PickupCodes-unsigned.ipa",
       "localizedDescription": "取件通 PickupCodes build-196\n取件码自动收集\n拼多多/菜鸟/京东短信取件码自动收进大字列表，截图 OCR、快捷指令导入，带小组件和灵动岛。\niOS 16+，未越狱自签保留插件，免费无广告。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "840c0a1b6fc8372ac34de6bac31f946f304956fdcbc0b111e5c66b6e6bed7921",
+      "minOSVersion": "16.0"
     },
     {
       "name": "NX",
@@ -343,7 +399,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/NX-v1.1.0-b3-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/NX-v1.1.0-b3-unsigned.ipa",
       "localizedDescription": "NX 1.1.0\n开源 X 客户端\n无广告，中英双语，帖子翻译和图片 OCR。\niOS 16+，未越狱自签，免费。",
-      "category": "应用"
+      "category": "应用",
+      "minOSVersion": "16.0",
+      "sha256": "cd62cfcfb2d0f1ac92a2f04eefd72330e8ab3feac3d1374ffad94b7ba8c001cf"
     },
     {
       "name": "DYYY 抖音增强",
@@ -354,7 +412,8 @@
       "iconURL": "",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/com.huami.dyyy_3.0_iphoneos-arm64.deb",
       "localizedDescription": "DYYY 抖音增强 3.0\ndeb 插件，注入目标：抖音\n调整抖音 UI、全屏清屏、倍速、无水印保存，双指长按进设置。用 LumaHub 注入 deb 到抖音 IPA。\n免费开源。",
-      "category": "插件"
+      "category": "插件",
+      "sha256": "15aa8f0580e543ef6d2a59b353f25902f6b3a95501ea0be52815f7402b239453"
     },
     {
       "name": "DYstorage 抖音插件管理",
@@ -365,7 +424,8 @@
       "iconURL": "",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/DYstorage_1.2.7.dylib",
       "localizedDescription": "DYstorage 抖音插件管理 1.2.7\ndylib 插件，注入目标：抖音\n把抖音设置页里所有第三方插件入口收进一个二级页统一管理，注入多个抖音插件时特别方便。\n免费。",
-      "category": "插件"
+      "category": "插件",
+      "sha256": "9bc1623f112276b2c40c59dafa8aa0a24c323ab2722142b0c53710b1dfa6fd77"
     },
     {
       "name": "XHSLiquid",
@@ -376,7 +436,8 @@
       "iconURL": "",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/XHSLiquid.dylib",
       "localizedDescription": "XHSLiquid 1.0.1\ndylib 插件，注入目标：小红书\n绕过版本检查开启液态玻璃底栏，双指长按2秒呼出面板。注入砸壳小红书 IPA 自签。\n免费。",
-      "category": "插件"
+      "category": "插件",
+      "sha256": "9a7b2a965b9b593cae3dbef89ab4816e79946e037a6313df8a917abcec2fb584"
     },
     {
       "name": "PrisonFLEX",
@@ -387,7 +448,8 @@
       "iconURL": "",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/PrisonFLEX.dylib",
       "localizedDescription": "PrisonFLEX 0.0.8a\ndylib 插件，注入目标：任意 App\n三指长按呼出 FLEX 调试面板，查界面层级、网络请求、文件。玩机调试必备。\n免费开源。",
-      "category": "插件"
+      "category": "插件",
+      "sha256": "c5c0f3b114fcc62770e8f0bbb62918435cb27c102c4e82e282293a91d1bd5535"
     },
     {
       "name": "Aidoku 漫画阅读",
@@ -398,7 +460,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Aidoku.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Aidoku.ipa",
       "localizedDescription": "Aidoku 漫画阅读 0.9.1\n原生漫画阅读器\n自加书源、本地 CBZ、Komga/Kavita、OCR 查词，已适配 iOS 27。\niOS 15+，未越狱自签，免费开源。",
-      "category": "应用"
+      "category": "应用",
+      "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Audion 音乐播放",
@@ -409,7 +473,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Audion-1.6.4-10-ios-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Audion-1.6.4-10-ios-unsigned.ipa",
       "localizedDescription": "Audion 音乐播放 1.6.4\n本地音乐播放器\nFLAC 等格式、同步歌词、后台播放、锁屏控制。\niOS 14+，未越狱自签，免费开源。",
-      "category": "应用"
+      "category": "应用",
+      "sha256": "d1b727321eecf61718ee29b0980a98c72c43a6c2ea64fcc64949093d9baf9061",
+      "minOSVersion": "14.0"
     },
     {
       "name": "Omasend 局域网传输",
@@ -420,7 +486,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/omasend-0.6.2-aarch64-apple-ios-unsigned.ipa",
       "localizedDescription": "Omasend 局域网传输 0.6.2\n局域网文件传输\nLocalSend 协议，和官方 LocalSend 互通，无账号无云，手机电脑互传文件。\niOS 15+，未越狱自签，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "3894040c64a0319a86bd8552a6ed0a9714852eb12c223caaa3fcb86756be178e",
+      "minOSVersion": "15.0"
     },
     {
       "name": "聚合助手",
@@ -431,7 +499,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/JuheAssistant-3.2.31-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/JuheAssistant-3.2.31-unsigned.ipa",
       "localizedDescription": "聚合助手 3.2.31\n设备/IPA 分析工具\n设备信息、电池健康、IPA 信息（包名/版本/权限/扩展）、容器备份清缓存、网络诊断。\niOS 17+，真机验证 27.0.1，未越狱自签，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "6005c964e86f38d0bc84cbdc22fb7245b8b562c4cbdbc1c0cc7e0167f608ab86",
+      "minOSVersion": "17.0"
     },
     {
       "name": "BattLab 电池实验室",
@@ -442,7 +512,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/BattLab_0.1.2.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/BattLab_0.1.2.ipa",
       "localizedDescription": "BattLab 电池实验室 0.1.2\n真实电池健康查看\n解析系统日志显示容量保持率、循环次数、内阻、是否原装电池、容量趋势。\niOS 15-27.3，未越狱自签，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c",
+      "minOSVersion": "16.0"
     },
     {
       "name": "WrapPin 虚拟定位",
@@ -453,7 +525,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WrapPin-Standard-1.0.29-build108-unsigned.ipa.icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
       "localizedDescription": "WrapPin 虚拟定位 1.0.29\n虚拟定位中文版\n地图选点、路线模拟、收藏历史、恢复真实位置，适配 iOS 27 本机配对。需配对记录+回环代理。\niOS 18+，未越狱自签，免费。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748",
+      "minOSVersion": "18.0"
     },
     {
       "name": "Orca AI 遥控",
@@ -464,7 +538,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Orca_0.2.0_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Orca_0.2.0.ipa",
       "localizedDescription": "Orca iOS 0.2.0\n手机上遥控电脑里的 AI 编程助手：和 Orca 桌面端配对后，在 iPhone 上看智能体干活、发指令、看终端、审代码改动，关掉 App 也能收到通知。门槛：iOS 26+，未越狱自签可装，免费；但必须先在电脑上装 Orca 桌面端，没电脑端单独装没用。官方包 huami1314/orca-ios。",
-      "category": "工具"
+      "category": "工具",
+      "minOSVersion": "26.0",
+      "sha256": "0c01ef8d91a56a3ff61059136d3857453e794d580a27ae3620e615e7180da09f"
     },
     {
       "name": "3106",
@@ -475,7 +551,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_3106-3.2.13-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_3106-3.2.13-unsigned.ipa",
       "localizedDescription": "3106 3.2.13 无越狱容器管理黑科技\n改区/开 Apple 智能、改灵动岛/锁屏文字/启动图、清开屏广告缓存、应用存档备份、任意文件替换、壁纸与拨号主题、状态栏/液态玻璃定制。\n门槛：iOS 27.0-27.2 可用（她 27.0.1 在范围内），免费开源，未签名需自签；注意 iOS 27 需要带 App Group 的显式描述文件，通配符证书描述文件不支持。改系统项有白苹果风险，先备份。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "c1494c55b1805fac29d719215b09ec688247d5d7849fb61d7733b3317df2e420",
+      "minOSVersion": "16.0"
     },
     {
       "name": "BiliSail",
@@ -484,9 +562,11 @@
       "versionDate": "2026-12-25T02:02:18+08:00",
       "size": 49021933,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_BiliSail-1.3.4_1-ios-arm64-unsigned_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_BiliSail-1.3.4_1-ios-arm64-unsigned.ipa",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
       "localizedDescription": "BiliSail 哔帆 1.3.4+1\nB站第三方客户端：原生播放、弹幕、批量离线下载、登录同步。\n门槛：iOS 15+，免费，未签名包需自签。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "de19fd1a0967e3ed7aecb0604ef317b3b086ad15b593d61dab3a370c98629f4e",
+      "minOSVersion": "15"
     },
     {
       "name": "直板也要玻璃",
@@ -497,7 +577,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_GlassForSlabs_2.2.ipa",
       "localizedDescription": "GlassForSlabs 2.2 直板也要玻璃\n给微信/QQ/小红书/B站等单独或批量开液态玻璃效果，可还原。\n门槛：iOS 26+，免费开源。小红书需 iOS 27.1+。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "67e40555785efcc41fe964d4d1c5571c7539816148827184fff346591a05fc9f",
+      "minOSVersion": "26.0"
     },
     {
       "name": "GoldenNugget",
@@ -508,7 +590,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GoldenNuggetMobile_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_GoldenNuggetMobile.ipa",
       "localizedDescription": "GoldenNugget Mobile 10.1.1\n本机系统魔改：动态壁纸、关 OTA/屏幕时间等，未越狱不用电脑。\n门槛：iOS 26.2–27.0+，免费开源。改系统前先备份，有数据丢失/白苹果风险。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0",
+      "minOSVersion": "26.0"
     },
     {
       "name": "HDmanager",
@@ -519,7 +603,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_HDmanager-0.7.3_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_HDmanager-0.7.3.ipa",
       "localizedDescription": "HDManager 0.7.3\n应用数据管理+备份+按应用清缓存，hotd0g 沙盒逃逸，未越狱可用。\n门槛：iOS 16+，免费开源，证书自签。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "f21592df28544fb489e0f4f6503737bd448f9140e10dd5a174726358c6f799a1",
+      "minOSVersion": "16.0"
     },
     {
       "name": "MitmCat 免证书抓包",
@@ -530,7 +616,9 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/MitmCat_1.1.1_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/MitmCat_1.1.1.ipa",
       "localizedDescription": "MitmCat 免证书抓包 1.1.1\n黑科技抓包：不用装/信任 CA 证书，直接在手机上看 App 和 Safari 的 HTTP/HTTPS 请求（地址、请求头、返回内容）。靠 iOS 证书校验漏洞，iOS 27.3.1 已修复，27.0.1 还能用。门槛：iOS 16+，未越狱可签，但证书必须带 Network Extension（packet-tunnel）权限，免费 Apple ID 不行；微信小程序等自带加密的抓不到。免费开源，官方包 missuo/MitmCat。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "67b21b1c02e3abd269b64ae83d0fe10e9c87f48f0133fa92e4270cbb00934d05",
+      "minOSVersion": "16.0"
     },
     {
       "name": "液态玻璃助手",
@@ -541,7 +629,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/8_LiquidGlassHelper-1.0.6_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/8_LiquidGlassHelper-1.0.6.ipa",
       "localizedDescription": "更新日志：增强小红书和微博稳定性",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "b8664fb3dc0d7f4d78155bf24458e0888e146c9f38e71ea54fbbec51f4f12569",
+      "minOSVersion": "17.0"
     },
     {
       "name": "APP",
@@ -550,9 +640,10 @@
       "versionDate": "2026-12-24T14:14:26+08:00",
       "size": 70396121,
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6_icon.png",
-      "downloadURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/7_APP_3.2.6.ipa",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
       "localizedDescription": "免越狱砸壳 APP 3.2.6\n\n—pxx917144686\n更新TF页历史版本",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5"
     },
     {
       "name": "MLoc",
@@ -563,7 +654,9 @@
       "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/3_MLoc_1.4_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3_MLoc_1.4.ipa",
       "localizedDescription": "🌍 全局虚拟定位 MLoc 1.4\n\n• 基于 CVE-2026-114015 的 MITM 下发本机定位\n• 不会被判定为模拟定位\n• 支持 iOS / iPadOS 26.0 – 27.3；27.3.1 已修复\n• 上游项目  wloc-ios\n\n🐱开源地址：huami1314/mloc",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "92e1e632befd177ec66d2105d99124f60ff6fe6c2a8621c27a50bb8aa5370562",
+      "minOSVersion": "26.0"
     },
     {
       "name": "GestaltX",
@@ -574,7 +667,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltX_1.2.4_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltX_1.2.4.ipa",
       "localizedDescription": "MobileGestalt 编辑工具：改机型标识、灵动岛、台前调度等系统字段。未签名需自签，签名保留 App Group。风险：改错字段可能白苹果，改前先在应用内备份。2026-12-23 官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a",
+      "minOSVersion": "26.0"
     },
     {
       "name": "AirBeep",
@@ -585,7 +680,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/airbeep-v3.0.8-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/airbeep-v3.0.8-unsigned.ipa",
       "localizedDescription": "AirPods/耳机相关工具。未签名需自签，不挑证书；iOS/iPadOS 26.0–27.3 RC，需开 iCloud 云盘。2026-12-15 官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "ab8a05deeabc2eed132055608f3a54a0a43f1e1615df68d15aac7c5a58e4bed8",
+      "minOSVersion": "26.0"
     },
     {
       "name": "FilzaEscaped-d 文件管理器",
@@ -596,7 +693,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Filzajailed_5.0-d_icon.png",
       "downloadURL": "https://git.jbjflab.top/admin/Filzajailed/releases/download/v5.0.0/Filzajailed_5.0-d.ipa",
       "localizedDescription": "未越狱 Filza 5.0 开发者版（原 FilzaEscaped-d）：沙盒逃逸进应用容器，带 SSH/WebDAV。iOS 26/27.2，未签名需自签。风险：改错文件应用闪退，先备份；SSH 默认密码务必改。包约 128MB 下载走作者官方线。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "eb3c6486d4496f22958de8e7159fbdb3792f3124bac08cc5e63751b95885fd9f",
+      "minOSVersion": "15.0"
     },
     {
       "name": "开幕 Camlo",
@@ -607,7 +706,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Camlo_v1.3.5_Bilingual_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Camlo_v1.3.5_Bilingual.ipa",
       "localizedDescription": "开屏广告/缓存管理工具（Kianuni）。未签名需自签，签名保留 App Group 才能一键直写；iOS/iPadOS 26.0–27.3 beta 1。2026-12-12 官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d",
+      "minOSVersion": "26.0"
     },
     {
       "name": "iReloc 虚拟定位",
@@ -618,7 +719,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iReloc-v1.1.0_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/iReloc-v1.1.0.ipa",
       "localizedDescription": "虚拟定位工具（Reloc 二次修改版）。未签名需自签，签名保留 App Group。风险：定位类工具注意账号风控。2026-12-10 作者官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
+      "minOSVersion": "16.0"
     },
     {
       "name": "微信玻璃开关",
@@ -629,7 +732,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCDuoGlass-1.0.2_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/WCDuoGlass-1.0.2.ipa",
       "localizedDescription": "微信液态玻璃开关工具。仅微信 8.0.81、iOS 27.3 beta1 及以下，签名须保留 App Groups，未签名需自签。2026-12-07 作者官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "0dbbe0cf193bdc55a9edf3eafed46b0a6fb2eec04bf9b979c263b193f754a999",
+      "minOSVersion": "17.0"
     },
     {
       "name": "Cloudn 云盘",
@@ -640,7 +745,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cloudn-v1.4.2_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cloudn-v1.4.2.ipa",
       "localizedDescription": "网盘/云存储客户端。未签名需自签，iOS 17+。2026-11-14 作者官方 release。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "469881a2ebc827a2eaead2bdde9adaee469d4c34aec6e7b0028ca0925c008885",
+      "minOSVersion": "17.0"
     },
     {
       "name": "3105",
@@ -651,7 +758,9 @@
       "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3105-2.0-unsigned_icon.png",
       "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3105-2.0-unsigned.ipa",
       "localizedDescription": "3105 工具。须企业证书签名且保留原 Bundle ID，SideStore/AltStore/LiveContainer 不支持。2026-09-14 作者官方 release v2.0。",
-      "category": "工具"
+      "category": "工具",
+      "sha256": "239cd9a10ad91bdd708bd84e1b75d6e8416a95d2b1e46e34e5e80cc58c324991",
+      "minOSVersion": "16.0"
     }
   ]
 }
