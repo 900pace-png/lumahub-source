@@ -9,15 +9,93 @@
     {
       "name": "Cyanide 系统魔改",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "version": "2.0.6-beta5-preview3",
-      "versionDate": "2026-12-29T05:04:09+08:00",
-      "size": 7873967,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.6-beta5-preview3.ipa",
-      "localizedDescription": "系统魔改工具 Beta5 预览3（2026-12-28 夜）：Terminus 内核路线，Dock/桌面布局、隐藏标签、关更新、状态栏温度、降频等。iOS 27.0–27.2.1（另支持 17.0–18.7.1、26.0–26.0.1），未签名需自签，免费。预览版可能有未知问题，先备份。",
+      "version": "2.0.9-beta7",
+      "versionDate": "2026-12-30T05:34:07+08:00",
+      "size": 7961073,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.9-beta7_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.9-beta7.ipa",
+      "localizedDescription": "系统魔改工具 Beta 7（2026-12-30 凌晨官方发布）：Terminus 内核读写路线，未越狱跑桌面插件——状态栏、Dock、图标主题等常驻插件回来了，新增 App 解密（把已装 App Store 应用生成解密 IPA，不含扩展）、运营商名字自定义、CarPlay 不用 Siri。iOS 27.0–27.2.1 特定机型，未签名需自签，免费。官方说 15 Pro Max/27.0.1 已确认能跑插件，Beta7 修了这组合可能重启的问题但还没在这机型上确认。早期 beta 可能卡死/重启，先备份、一次只开一个，常驻插件开着别直接关 Cyanide。",
       "category": "工具",
-      "sha256": "c511250eb7bd15e1e6be02bec66dbaab1736c6047c3f6f858083d6c7ec742052",
+      "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9",
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "version": "0.4.5",
+      "versionDate": "2026-12-30T02:09:42+08:00",
+      "size": 4176267,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.4.5_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.4.5.ipa",
+      "localizedDescription": "未越狱改系统外观 0.4.5（2026-12-30 凌晨）：钱包卡面换图（带备份还原）、状态栏运营商/信号格/时钟/电量自定义、锁屏时钟字体、状态栏跳秒、通话录音提示静音、图标/角标替换、液态玻璃强开；本版新增锁屏时钟字体和状态栏秒数。iOS 26.0–27.4 beta，未签名需自签（包名要和描述文件对上或用通配），免费开源。改系统文件类，先备份再试。",
+      "category": "工具",
+      "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0",
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "version": "3.3",
+      "versionDate": "2026-12-30T00:38:53+08:00",
+      "size": 19581879,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.3_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.3.ipa",
+      "localizedDescription": "未越狱系统魔改工具箱 3.3（2026-12-30 凌晨）：同步 Terminus Beta6 引擎（560 个机型/系统精确档案），新增一批一键插件（隐藏 Dock 背景、隐藏页点、双击锁屏、零唤醒动画等）和主屏/Dock 间距、逐图标缩放。iOS 26.0 起，Terminus 路线限 27.0–27.2.1，未签名需自签，签名保留 App Group。实验开关别乱开，内核工具先备份、一次只开一个功能。",
+      "category": "工具",
+      "sha256": "32f70723645fd216ca24eca99dfde9dc0928685927b7c62ae74ab12f4e6b698c",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "直板也要玻璃",
+      "bundleIdentifier": "com.vct.glassforslabs",
+      "version": "2.3",
+      "versionDate": "2026-12-29T23:52:57+08:00",
+      "size": 8333160,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GlassForSlabs_2.3_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GlassForSlabs_2.3.ipa",
+      "localizedDescription": "直板 iPhone 液态玻璃开关 2.3（2026-12-29 夜）：未越狱批量开启微信、企业微信、QQ、B站、淘宝、京东、微博、X、TikTok 等内置液态玻璃底栏，可查状态、可还原；本版新增腾讯视频（作者提醒适配问题多、谨慎开）、适配 X 12.53。iOS 26.0+ 仅 iPhone，需自签、开 iCloud 云盘，操作前完全退出目标 App；小红书那项要 iOS 27.1+。免费开源。",
+      "category": "工具",
+      "sha256": "d320e5bd6860ff8a861089d96de70323dd4fce5bcf5229fe40fa210f2c05c840",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "3uFPSync 加密包安装",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "version": "1.1.0-build3",
+      "versionDate": "2026-12-29T21:49:49+08:00",
+      "size": 9889751,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.1.0-build3-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+      "localizedDescription": "手机端 FairPlay 授权同步+加密包安装 1.1.0 build3（2026-12-29 夜）：不用电脑装下架应用和 3u/i4 加密包，无线配对+内置回环。本版主要修 iOS 15/16 回环连接问题，27.0.1 直接收益有限。iOS 15+，未签名需自签并带网络扩展权限（没权限用 LocalDevVPN 兜底）。注意首次授权依赖第三方授权服务。",
+      "category": "工具",
+      "sha256": "dfb0ac6ac1752df544b9e95bea100d634113d05e4c23e8c289aad5958c112cba",
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Madeira 跑Windows游戏",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "version": "0.3.31",
+      "versionDate": "2026-12-29T14:30:48+08:00",
+      "size": 447796869,
+      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Madeira-0.3.19_icon.png",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "localizedDescription": "未越狱在 iPhone 上跑 Windows PC 游戏 0.3.31（2026-12-29，Wine+FEX 翻译+Direct3D 转 Metal），本版修生化危机4、黑道圣徒2、极限竞速地平线4等一批游戏兼容。门槛：iOS 26+，需 JIT（iOS 27 可本机配对免电脑），签名保留扩展；研究项目，兼容帧率因游戏而异。包约 448MB，下载走官方 GitHub 线。",
+      "category": "工具",
+      "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc",
+      "minOSVersion": "26"
+    },
+    {
+      "name": "Swipterm Linux容器",
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "version": "0.2.5",
+      "versionDate": "2026-12-29T09:44:48+08:00",
+      "size": 46131914,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Swipterm_icon.png",
+      "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.5/Swipterm.ipa",
+      "localizedDescription": "iPhone 上跑完整 Linux 的容器终端 0.2.5（2026-12-29）：启动未修改的 ARM64 Linux 内核，内置 15 个发行版、支持容器镜像和自备系统盘，Ghostty 终端，可挂载手机目录、USB/IP 接 USB 设备。无 JIT 靠自研模拟器也能跑，侧载版可开原生 JIT 更快。已被 App Store 下架，现只能自签。免费开源，包约 46MB 下载走官方 GitHub 线。",
+      "category": "工具",
+      "sha256": "541519d8086a867259b86d2c2d95a3a2960238ff8687eb1b882b8be6aa81e9ee",
+      "minOSVersion": "15.0"
     },
     {
       "name": "lara-f2 内核工具箱",
@@ -57,19 +135,6 @@
       "category": "工具",
       "sha256": "d576c5e573cf4acb78bd240a2c4f83ff5a9decac0146f8bc44692f8d8fe45e79",
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "3uFPSync 加密包安装",
-      "bundleIdentifier": "com.sociart.fpsync",
-      "version": "1.0.9",
-      "versionDate": "2026-12-29T01:03:14+08:00",
-      "size": 9883592,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/3uFPSync-iOS-1.0.9-unsigned.ipa",
-      "localizedDescription": "手机端 FairPlay 授权同步+加密包安装 1.0.9（2026-12-28）：不用电脑、不用反复重签，装下架应用和 3u/i4 加密包，1.0.8 起双授权可互转。iOS 15+，未签名需自签并注入配套权限。注意：首次授权依赖第三方授权服务，服务不可用且设备没授权过可能进不去。",
-      "category": "工具",
-      "minOSVersion": "15.0",
-      "sha256": "8cf0f70929889e68c4c13bb6dc424536ba78160e431ea7f67268d153077a73b1"
     },
     {
       "name": "OmniDownloader 下载器",
@@ -199,32 +264,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Samae",
-      "bundleIdentifier": "com.hitori.samae",
-      "version": "3.0.2",
-      "versionDate": "2026-12-27T21:17:00+08:00",
-      "size": 17634007,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Samae_3.0.2.ipa",
-      "localizedDescription": "未越狱系统魔改工具（Terminus/hotd0g/Splork 路线）：改系统界面与功能。支持 iOS 26.0–27.4 beta 1，未签名需自签，签名保留 App Group。风险：内核漏洞工具，先备份、一次只开一个功能。2026-12-27 官方 release。",
-      "category": "工具",
-      "sha256": "1b9e6afa5c416058c84c9e667a835ea2459fbebf0d85d463394d39de145bf7bc",
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "Madeira 跑Windows游戏",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "version": "0.3.19",
-      "versionDate": "2026-12-27T10:27:39+08:00",
-      "size": 437829083,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Madeira-0.3.19_icon.png",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
-      "localizedDescription": "未越狱在 iPhone 上跑 Windows PC 游戏（Wine+FEX 翻译+Direct3D 转 Metal），可接 Steam/Epic/GOG。门槛：iOS 26+，需 JIT（StikDebug 或内置 StikJIT，iOS 27 可本机配对免电脑），签名保留扩展；研究项目，兼容帧率因游戏而异。2026-12-26 官方 release，包约 438MB，下载走官方 GitHub 线。",
-      "category": "工具",
-      "sha256": "9a9fe8d870c0207148cbb59c0a7c5c34cf8f0eb70f018c8b9153d5bff4ff4d38",
-      "minOSVersion": "26"
-    },
-    {
       "name": "Gester 系统魔改",
       "bundleIdentifier": "com.shashwath.gester",
       "version": "3.0.0",
@@ -260,19 +299,6 @@
       "localizedDescription": "✅地铁跑酷  7.09.0  更新\n\n✅无敌状态\n✅无限跳跃和滑板\n✅解锁全部人物、滑板、背饰\n✅十倍得分\n✅无视任何障碍物\n✅修复证书闪退问题\n✅巨魔或者 证书签名安装软件\n\n🏷️#地铁跑酷 #游戏\n\n❇️ 资源频道               💬交流群组",
       "category": "工具",
       "sha256": "9db2c3bf2a9bd07ebb6905713f99334cd74616515b4b9c85c69aadecf976e1fd"
-    },
-    {
-      "name": "Facet",
-      "bundleIdentifier": "com.huami.facet",
-      "version": "0.2.6",
-      "versionDate": "2026-12-25T19:10:11+08:00",
-      "size": 2621336,
-      "iconURL": "https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa.icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Facet_0.2.6.ipa",
-      "localizedDescription": "Facet 0.2.6\n状态栏定制黑科技\n改运营商名/双卡显示、5G网络类型、信号格、时钟文字、电量百分比、隐藏系统图标，还有 Wallet 卡面和密码键盘主题。\niOS 26-27.4，未越狱证书侧载，不需要 App Group，免费开源。",
-      "category": "工具",
-      "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
-      "minOSVersion": "16.0"
     },
     {
       "name": "Regitela",
@@ -567,19 +593,6 @@
       "category": "工具",
       "sha256": "de19fd1a0967e3ed7aecb0604ef317b3b086ad15b593d61dab3a370c98629f4e",
       "minOSVersion": "15"
-    },
-    {
-      "name": "直板也要玻璃",
-      "bundleIdentifier": "com.vct.glassforslabs",
-      "version": "2.2",
-      "versionDate": "2026-12-25T02:02:14+08:00",
-      "size": 8179061,
-      "iconURL": "https://github.com/900pace-png/lumahub-source/releases/download/packet-capture/daily_GlassForSlabs_2.2_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/daily_GlassForSlabs_2.2.ipa",
-      "localizedDescription": "GlassForSlabs 2.2 直板也要玻璃\n给微信/QQ/小红书/B站等单独或批量开液态玻璃效果，可还原。\n门槛：iOS 26+，免费开源。小红书需 iOS 27.1+。",
-      "category": "工具",
-      "sha256": "67e40555785efcc41fe964d4d1c5571c7539816148827184fff346591a05fc9f",
-      "minOSVersion": "26.0"
     },
     {
       "name": "GoldenNugget",
