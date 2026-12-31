@@ -7,16 +7,42 @@
   "message": "LumaHub 抓包软件源",
   "apps": [
     {
+      "name": "Filza Jailed 27 文件管理器",
+      "bundleIdentifier": "com.34306.filza5",
+      "version": "3.9.1",
+      "versionDate": "2026-12-30T22:16:12+08:00",
+      "size": 21291580,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27_icon.png",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "localizedDescription": "未越狱文件管理器 3.9.1（2026-12-30，包内 Filza 5.0.1）：沙盒逃逸后浏览/改系统和各 App 数据目录。本版主要修 3.8 换内核引擎后几类芯片打不开的问题（A13 的 27.0–27.0.1、A16 的 27.0–27.0.1 等），作者说这版没在受影响真机上测过；15 Pro Max 这类 A17 机型 3.8 能用则本版无变化。支持 iOS 17.0–26.0.1 与 27.0–27.2.1，未签名需自签，免费。往受保护目录粘贴/删除后等一两秒再关，写一半强关可能要重启。包约 21MB，下载走官方 GitHub 线。",
+      "category": "工具",
+      "sha256": "b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377",
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Penumbra 半越狱",
+      "bundleIdentifier": "com.sociart.penumbra",
+      "version": "2.0.9",
+      "versionDate": "2026-12-30T12:27:00+08:00",
+      "size": 4741850,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.9_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.9.ipa",
+      "localizedDescription": "半越狱工具 2.0.9（2026-12-30 官方发布）：Terminus 内核读写 + Cyanide 插件层，内置层从 Beta 4 追到 Beta 7，未越狱跑桌面插件、文件/系统工具、屏蔽系统更新。不是完整越狱，没有插件商店/引导包。iOS 27.0–27.2.1，27.3 起装了也跑不了；未签名需自签，免费。作者实测机是 iPhone 16/27.0.1，15 Pro Max/27.0.1 未在作者实测名单。早期版本可能卡死/重启，先备份。",
+      "category": "工具",
+      "sha256": "9c204e1b8e615c714ea6063b8b79bebcd4fc861ed0989056b4155acd19fad599",
+      "minOSVersion": "17.0"
+    },
+    {
       "name": "Cyanide 系统魔改",
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "version": "2.0.9-beta7",
-      "versionDate": "2026-12-30T05:34:07+08:00",
-      "size": 7961073,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.9-beta7_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.9-beta7.ipa",
-      "localizedDescription": "系统魔改工具 Beta 7（2026-12-30 凌晨官方发布）：Terminus 内核读写路线，未越狱跑桌面插件——状态栏、Dock、图标主题等常驻插件回来了，新增 App 解密（把已装 App Store 应用生成解密 IPA，不含扩展）、运营商名字自定义、CarPlay 不用 Siri。iOS 27.0–27.2.1 特定机型，未签名需自签，免费。官方说 15 Pro Max/27.0.1 已确认能跑插件，Beta7 修了这组合可能重启的问题但还没在这机型上确认。早期 beta 可能卡死/重启，先备份、一次只开一个，常驻插件开着别直接关 Cyanide。",
+      "version": "2.0.11-beta9",
+      "versionDate": "2026-12-30T12:00:00+08:00",
+      "size": 8316444,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.11-beta9_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Cyanide-2.0.11-beta9.ipa",
+      "localizedDescription": "系统魔改工具 Beta 9（2026-12-30 官方发布，包内版本 2.0.11）：Terminus 内核读写路线，未越狱跑桌面插件。本版新增隐藏底部小白条（不用注销桌面，重启/注销后恢复）、换系统字体/锁屏时钟字体（重启恢复原字体）、主屏边距可调到负数、Gravity 图标可手指拖；Beta 8 已修常驻插件发热重启并补齐简体中文。iOS 27.0–27.2.1 特定机型，官方确认 15 Pro Max/27.0.1 能跑插件；未签名需自签，免费，不要装进 LiveContainer。早期 beta 可能卡死/重启，先备份、一次只开一个，常驻插件开着别直接关 Cyanide，更新前先关常驻插件并重启。",
       "category": "工具",
-      "sha256": "abbd3d8c25ba7737fc1d942f7df1f4b6731b0675645533fcbcd7e41dd7a4a6b9",
+      "sha256": "3358e7eff2d4896fa103dd0f3740ea5179ee44dbe01bec60263fefea9cabe0e8",
       "minOSVersion": "17.0"
     },
     {
@@ -59,6 +85,19 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "GestaltMoon 系统工具箱",
+      "bundleIdentifier": "com.startech.gestaltmoon",
+      "version": "9.0",
+      "versionDate": "2026-12-29T22:13:39+08:00",
+      "size": 21109538,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/GestaltMoon_icon.png",
+      "downloadURL": "https://github.com/eliyaabouei-cloud/GestaltMoon/releases/download/9.0/GestaltMoon.ipa",
+      "localizedDescription": "未越狱系统定制工具箱 9.0（2026-12-29 晚官方发布）：壁纸制作、图标主题、隐藏系统设置项、状态栏控制、缓存清理、备份，主屏图标排序带真实图标预览；本版新增用 Apple TV 描述文件屏蔽系统更新、控制中心模块编排工具、系统缓存清理，改动即时生效，14 种语言全翻译。iOS 26.0–27.4 beta，27.0–27.2.1 自动走 Terminus 文件访问；未签名需自签，免费。改系统文件类，先备份再试。包约 21MB，下载走官方 GitHub 线。",
+      "category": "工具",
+      "sha256": "27d5c48e2660139c5f786c239464a78d694d9723a59cbd138605a84063b039fd",
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "3uFPSync 加密包安装",
       "bundleIdentifier": "com.sociart.fpsync",
       "version": "1.1.0-build3",
@@ -72,6 +111,19 @@
       "minOSVersion": "15.0"
     },
     {
+      "name": "Glasser 液态玻璃调校",
+      "bundleIdentifier": "com.mrpotato.glasser",
+      "version": "1.1.0",
+      "versionDate": "2026-12-29T21:10:40+08:00",
+      "size": 15755146,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Glasser_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Glasser.ipa",
+      "localizedDescription": "液态玻璃材质调校工具 1.1.0（2026-12-29 前后，官方发布日期未核实）：未越狱调 iOS 26/27 界面的液态玻璃材质效果，基于 lara-f2 内核读写路线。未签名需自签，免费。注意：已有 iPhone 16 Pro/27.2.1 跑不起来的反馈，15 Pro Max/27.0.1 未确认能跑；内核类工具先备份、一次只改一处。",
+      "category": "工具",
+      "sha256": "fd110f7181f2f6a445952d97db31fa40dafd5083216aacc003c5012611007f89",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Madeira 跑Windows游戏",
       "bundleIdentifier": "com.willfaust.madeora",
       "version": "0.3.31",
@@ -83,6 +135,19 @@
       "category": "工具",
       "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc",
       "minOSVersion": "26"
+    },
+    {
+      "name": "Fluidity 动画速度",
+      "bundleIdentifier": "com.romashkatea.Fluidity",
+      "version": "1.1",
+      "versionDate": "2026-12-29T10:34:52+08:00",
+      "size": 2258353,
+      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Fluidity-1.1-unsigned_icon.png",
+      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Fluidity-1.1-unsigned.ipa",
+      "localizedDescription": "桌面动画速度调节 1.1（2026-12-29 前后，官方发布日期未核实）：未越狱用 Terminus 内核读写实时调 App 打开/关闭动画快慢，1.00 是原速，调高更快、调低更慢更顺。iOS 27.0+，未签名需自签，免费。作者实测名单只有 iPhone Duo、18 Pro、17 Pro、Air，15 Pro Max/27.0.1 不在名单，可能跑不了；内核类工具先备份。",
+      "category": "工具",
+      "sha256": "c1c118103bbd138ad1a442e60bd0fce0d5fada4e703de3d6c7ec3e908e7fe418",
+      "minOSVersion": "27.0"
     },
     {
       "name": "Swipterm Linux容器",
@@ -124,19 +189,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Penumbra 半越狱",
-      "bundleIdentifier": "com.sociart.penumbra",
-      "version": "2.0.3",
-      "versionDate": "2026-12-29T01:08:44+08:00",
-      "size": 4638007,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3_icon.png",
-      "downloadURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/Penumbra-2.0.3.ipa",
-      "localizedDescription": "新出的半越狱（2026-12-28 首发）：Terminus 内核读写 + Cyanide 插件层，一键激活，桌面插件、文件工具、关系统更新。iOS 27.0–27.2.1，未签名需自签，免费。官方只实测 iPhone 16 / 27.0.1，15 Pro Max 跟上游走未验证；iPad 不支持，iPhone 12 系列关了。重启就失效要重新激活。先备份。",
-      "category": "工具",
-      "sha256": "d576c5e573cf4acb78bd240a2c4f83ff5a9decac0146f8bc44692f8d8fe45e79",
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "OmniDownloader 下载器",
       "bundleIdentifier": "com.omnidownloader.ios",
       "version": "1.7.61",
@@ -161,18 +213,6 @@
       "category": "工具",
       "sha256": "4f6caf3e16383247d0dbe7427f88fb980cc0ce7a8bad558f7f4e448a83dd03af",
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Filza Jailed 27 文件管理器",
-      "bundleIdentifier": "com.34306.filza5",
-      "version": "3.8",
-      "versionDate": "2026-12-28T20:06:57+08:00",
-      "size": 21285184,
-      "iconURL": "https://fastly.jsdelivr.net/gh/900pace-png/lumahub-source@main/packet/FilzaJailed27_icon.png",
-      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa",
-      "localizedDescription": "未越狱 Filza 文件管理器 3.8（2026-12-28，包内 Filza 5.0.1）：iOS 27 路线换新 Terminus 引擎，支持 iPhone 11 到 Duo、iOS 27.0–27.2.1，另支持 17.0–26.0.1。未签名需自签。作者提醒 iPhone 未亲自实测，3.8 不行就退回 3.7.3；操作受保护文件夹时别关应用。包约 21MB 下载走官方 GitHub 线。",
-      "category": "工具",
-      "sha256": "712a5aad3a2bfee36efd0b733aca19486aefacb045d21c8d9f274d0e6df1fea5"
     },
     {
       "name": "叠号 账号管理",
