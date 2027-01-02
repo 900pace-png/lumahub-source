@@ -5,12 +5,12 @@
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "Filefish（基于 WuBarlynn MIT 源码）",
-   "description": "Flyme 风格自由小窗：边角/侧边扇形呼出 QQ、微信、抖音、X、Turrit、网易云；拖动手柄缩放，迷你窗拖动贴边隐藏，手柄/迷你窗双击全屏。无需 MilkyWay。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT）。",
+   "description": "Flyme 风格自由小窗：边角/侧边扇形呼出 QQ、微信、抖音、X、Turrit、网易云；拖动手柄缩放，迷你窗拖动贴边隐藏，手柄/迷你窗双击全屏。无需 MilkyWay。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT）。 1.0.1 参考各家小窗动画：挂起贴上角、弹簧回弹、扇形图标逐个弹出。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.0.json",
-   "sha256": "1526872007fa22a3a2be6edb95a7fa6a4d672a6d690b4c8352fee09d613a910d"
+   "file": "packages/com.filefish.meizu-window-1.0.1.json",
+   "sha256": "9d642dfca54c609c3f8b029501bb648a186c53a522ccee7f50c5ae1a82aae68b"
   }
  ]
 }
