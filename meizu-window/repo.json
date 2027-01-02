@@ -1,16 +1,16 @@
 {
  "name": "魅族小窗 · 爸爸版源",
- "description": "jinsb 魅族小窗：扇形六应用、拖动缩放、贴边隐藏、双击全屏。基于 WuBarlynn MIT 源码。",
+ "description": "jinsb 魅族小窗：右侧竖排液态玻璃条、拖动缩放、贴边隐藏、双击全屏。基于 WuBarlynn MIT 源码。",
  "packages": [
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": "Filefish（基于 WuBarlynn MIT 源码）",
-   "description": "Flyme 风格自由小窗：边角/侧边扇形呼出 QQ、微信、抖音、X、Turrit、网易云；拖动手柄缩放，迷你窗拖动贴边隐藏，手柄/迷你窗双击全屏。无需 MilkyWay。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT）。 1.0.1 参考各家小窗动画：挂起贴上角、弹簧回弹、扇形图标逐个弹出。",
+   "description": "Flyme 风格自由小窗：右侧竖排液态玻璃条呼出 QQ、微信、抖音、X、Turrit、网易云；拖动手柄缩放，迷你窗拖动贴边隐藏，手柄/迷你窗双击全屏。无需 MilkyWay。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT）。1.0.2 不要扇形：改右侧竖排液态玻璃条，图标统一大小竖排、高光描边、阴影，从右侧滑入。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.1.json",
-   "sha256": "9d642dfca54c609c3f8b029501bb648a186c53a522ccee7f50c5ae1a82aae68b"
+   "file": "packages/com.filefish.meizu-window-1.0.2.json",
+   "sha256": "326fa3c14a905bb6228553c7273c5a4bfb17b48c45c4ffc289aab45db8323c4e"
   }
  ]
 }
