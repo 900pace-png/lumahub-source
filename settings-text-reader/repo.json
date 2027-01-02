@@ -3,6 +3,16 @@
  "description": "jinsb 插件：修改系统设置里显示的文字（设置内版按规则替换，如 关于本机=乐小熙的iPhone；SpringBoard 版读当前页文字核对原字）。jinsb 2.7.0 拒绝系统 App，修改版要用 2.6.0 注入设置。",
  "packages": [
   {
+   "id": "com.filefish.settings-text-overlay",
+   "name": "设置文字覆盖 · 爸爸版",
+   "version": "1.0.0",
+   "author": "Filefish",
+   "description": "盖住系统设置里的原字显示新字（默认 关于本机=乐小熙的iPhone）。jinsb 拒绝注入系统自带 App 改不了里面，本版跑桌面层覆盖：打开设置自动定位原字盖上新字，覆盖块不挡点按。定位不到时用手动坐标，可开校准模式拖动对齐。规则 原字=新字 多条分号隔开。未真机验证，位置不对截图迭代。",
+   "section": "工具",
+   "file": "packages/com.filefish.settings-text-overlay-1.0.0.json",
+   "sha256": "3b9199aae2a61192f9669624cee9aa0dbdb3aaff94ea3cbadc0892f1908ca7d0"
+  },
+  {
    "id": "com.filefish.settings-text-reader",
    "name": "设置文字读取 · 爸爸版",
    "version": "1.0.0",

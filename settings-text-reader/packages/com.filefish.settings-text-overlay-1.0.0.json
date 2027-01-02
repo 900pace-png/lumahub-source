@@ -1,0 +1,101 @@
+{
+ "id": "com.filefish.settings-text-overlay",
+ "name": "设置文字覆盖 · 爸爸版",
+ "version": "1.0.0",
+ "author": "Filefish",
+ "section": "工具",
+ "description": "盖住系统设置里的原字显示新字（默认 关于本机=乐小熙的iPhone）。jinsb 拒绝注入系统自带 App 改不了里面，本版跑桌面层覆盖：打开设置自动定位原字盖上新字，覆盖块不挡点按。定位不到时用手动坐标，可开校准模式拖动对齐。规则 原字=新字 多条分号隔开。未真机验证，位置不对截图迭代。",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用设置文字覆盖",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "rules",
+   "title": "覆盖规则（原字=新字，多条分号隔开）",
+   "kind": "text",
+   "default": "关于本机=乐小熙的iPhone"
+  },
+  {
+   "key": "fontSize",
+   "title": "新字大小",
+   "kind": "slider",
+   "default": 17,
+   "min": 12,
+   "max": 24,
+   "step": 1
+  },
+  {
+   "key": "bgMode",
+   "title": "覆盖块底色",
+   "kind": "choice",
+   "default": "自动",
+   "options": [
+    "自动",
+    "白底",
+    "黑底"
+   ]
+  },
+  {
+   "key": "calibrate",
+   "title": "校准模式（红框可拖动，拖完关掉）",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "manualOnly",
+   "title": "只用手动坐标（不自动定位）",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "manualFallback",
+   "title": "自动定位不到时用手动坐标",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "manualX",
+   "title": "手动横坐标",
+   "kind": "slider",
+   "default": 56,
+   "min": 0,
+   "max": 380,
+   "step": 1
+  },
+  {
+   "key": "manualY",
+   "title": "手动纵坐标",
+   "kind": "slider",
+   "default": 300,
+   "min": 0,
+   "max": 860,
+   "step": 1
+  },
+  {
+   "key": "manualW",
+   "title": "手动宽度",
+   "kind": "slider",
+   "default": 190,
+   "min": 40,
+   "max": 380,
+   "step": 2
+  },
+  {
+   "key": "manualH",
+   "title": "手动高度",
+   "kind": "slider",
+   "default": 26,
+   "min": 16,
+   "max": 60,
+   "step": 1
+  },
+  {
+   "kind": "note",
+   "title": "用法：打开本插件注入，打开系统设置到通用页，看关于本机是否被盖成乐小熙的iPhone。位置偏了开校准模式拖红框对齐再关校准；盖错页/跟不上滚动截图发回迭代。"
+  }
+ ],
+ "script": "// 设置文字覆盖 · 爸爸版 for jinsb（SpringBoard 覆盖版）\n// 爸爸 2027-01-03 选定：jinsb 拒绝注入系统自带 App，设置进程进不去，\n// 改走覆盖——打开设置时在原字上面盖一块同底色新字（默认\n// 关于本机=乐小熙的iPhone）。位置优先走无障碍 AX 找原字坐标自动贴合，\n// 找不到用手动坐标（设置里调 x/y/宽/高，或开校准模式拖动）。\n// 覆盖块不吃触控，行还能点。只改显示，关插件恢复。未真机验证：\n// AX 在爸爸机型能不能定位、滚动跟随准不准，要截图迭代。\nvar switchOn = true;\nvar hostWindow = null, holder = null, hostFailed = false;\nvar overlays = []; // {view,label,from,to}\nvar axRoot = null, axTried = 0;\nvar gestureTargetObj = null;\nvar GESTURE_TARGET = \"SBCaptureHardwareButton\";\nvar GESTURE_ACTION = \"_captureButtonGestureRecognizerAction:\";\n\nfunction C(name) { try { return cls(name); } catch (e) { return null; } }\nfunction safe(label, fn, fb) {\n  try { return fn(); } catch (e) {\n    try { log(\"[设置文字读取] \" + label + \": \" + String(e)); } catch (_) {}\n    return fb;\n  }\n}\nfunction P(key, def) {\n  try { var v = pref(key); return (v === undefined || v === null) ? def : v; }\n  catch (e) { return def; }\n}\nfunction toArray(x) {\n  if (!x) return [];\n  if (Array.isArray(x)) return x;\n  try {\n    if (typeof x.count === \"function\") {\n      var n = Number(x.count()), a = [];\n      for (var i = 0; i < n; i++) { try { a.push(x.objectAtIndex_(i)); } catch (e) {} }\n      return a;\n    }\n  } catch (e) {}\n  try { var all = x.allObjects(); if (Array.isArray(all)) return all; } catch (e) {}\n  return [];\n}\nfunction str(v) {\n  if (v === undefined || v === null) return \"\";\n  try { return String(v).replace(/\\s+/g, \" \").trim(); } catch (e) { return \"\"; }\n}\nfunction color(r, g, b, a) {\n  return safe(\"color\", function () {\n    return C(\"UIColor\").colorWithRed_green_blue_alpha_(r, g, b, a);\n  }, null);\n}\nfunction white(a) { return color(1, 1, 1, a); }\nfunction clearColor() { return safe(\"clear\", function () { return C(\"UIColor\").clearColor(); }, null); }\nfunction uiView(frame, bg, radius) {\n  var V = C(\"UIView\"); if (!V) return null;\n  var v = safe(\"uiView\", function () { return V.alloc().initWithFrame_(frame); }, null);\n  if (!v) return null;\n  safe(\"uiViewStyle\", function () {\n    if (bg) v.setBackgroundColor_(bg);\n    if (radius) {\n      v.layer().setCornerRadius_(radius);\n      v.layer().setMasksToBounds_(true);\n      v.setClipsToBounds_(true);\n    }\n  });\n  return v;\n}\nfunction uiLabel(frame, text, size, col, align, bold) {\n  var L = C(\"UILabel\"); if (!L) return null;\n  var l = safe(\"uiLabel\", function () { return L.alloc().initWithFrame_(frame); }, null);\n  if (!l) return null;\n  safe(\"uiLabelStyle\", function () {\n    l.setText_(String(text || \"\"));\n    if (col) l.setTextColor_(col);\n    l.setFont_(bold ? C(\"UIFont\").boldSystemFontOfSize_(size)\n                    : C(\"UIFont\").systemFontOfSize_(size));\n    l.setTextAlignment_(align === undefined ? 1 : align);\n    l.setNumberOfLines_(1);\n    l.setAdjustsFontSizeToFitWidth_(true);\n    l.setMinimumScaleFactor_(0.5);\n    l.setBackgroundColor_(clearColor());\n    l.setUserInteractionEnabled_(false);\n  });\n  return l;\n}\nfunction screenRect() {\n  return safe(\"screen\", function () {\n    var b = C(\"UIScreen\").mainScreen().bounds();\n    return [0, 0, Number(b[2]), Number(b[3])];\n  }, [0, 0, 402, 874]);\n}\nfunction appObj() {\n  return safe(\"app\", function () { return C(\"UIApplication\").sharedApplication(); }, null);\n}\nfunction frontBundle() {\n  return safe(\"frontBundle\", function () {\n    var app = appObj();\n    if (!app || !app.respondsToSelector_(\"_accessibilityFrontMostApplication\")) return null;\n    var front = app.call(\"_accessibilityFrontMostApplication\");\n    var id = front && front.bundleIdentifier();\n    return id ? String(id) : null;\n  }, null);\n}\nfunction isLockScreen() {\n  return safe(\"lock\", function () {\n    var L = C(\"SBLockScreenManager\");\n    var m = L && L.sharedInstance();\n    if (!m) return false;\n    if (m.respondsToSelector_(\"isUILocked\")) return !!m.isUILocked();\n    if (m.respondsToSelector_(\"isLockScreenActive\")) return !!m.isLockScreenActive();\n    return false;\n  }, false);\n}\n\n\n// ---------------- 手势（校准拖动） ----------------\nfunction gestureTarget() {\n  if (!gestureTargetObj) gestureTargetObj = C(GESTURE_TARGET).alloc().init();\n  return gestureTargetObj;\n}\nsafe(\"gestureHook\", function () {\n  hook(GESTURE_TARGET, GESTURE_ACTION, function (self, orig, recognizer) {\n    var name = safe(\"gname\", function () { return String(recognizer.name() || \"\"); }, \"\");\n    if (name.indexOf(\"ov.\") === 0) {\n      if (name === \"ov.pan\") onPan(recognizer);\n      return;\n    }\n    return orig();\n  });\n});\nfunction onPan(g) {\n  safe(\"pan\", function () {\n    if (!P(\"calibrate\", false) || !overlays.length) return;\n    var v = overlays[0].view;\n    var t = g.translationInView_(holder);\n    var f = v.frame();\n    var nx = Number(f[0]) + Number(t[0]), ny = Number(f[1]) + Number(t[1]);\n    v.setFrame_([nx, ny, Number(f[2]), Number(f[3])]);\n    g.setTranslation_inView_([0, 0], holder);\n    var state = Number(g.state());\n    if (state === 3 || state === 4 || state === 5) { // ended/cancelled/failed\n      setPref(\"manualX\", Math.round(nx));\n      setPref(\"manualY\", Math.round(ny));\n      log(\"[设置文字覆盖] 校准位置已存 x=\" + Math.round(nx) + \" y=\" + Math.round(ny));\n    }\n  });\n}\nfunction addPan(view) {\n  var Cls = C(\"UIPanGestureRecognizer\");\n  if (!Cls || !view) return;\n  var g = safe(\"panNew\", function () {\n    return Cls.alloc().initWithTarget_action_(gestureTarget(), GESTURE_ACTION);\n  }, null);\n  if (!g) return;\n  safe(\"panSetup\", function () { g.setName_(\"ov.pan\"); view.addGestureRecognizer_(g); });\n}\n\n// ---------------- 宿主窗口 ----------------\nfunction ensureHost() {\n  if (!switchOn || !P(\"enabled\", true) || hostFailed) return false;\n  if (holder) return true;\n  var scene = safe(\"scene\", function () {\n    return appObj().windowSceneManager().embeddedDisplayWindowScene();\n  }, null);\n  var h = null;\n  var TW = C(\"SBFTouchPassThroughWindow\");\n  if (TW && scene) h = safe(\"hostTW\", function () {\n    return TW.alloc().initWithWindowScene_role_debugName_(scene, null, \"SettingsTextOverlay\");\n  }, null);\n  if (!h && scene) {\n    var UW = C(\"UIWindow\");\n    if (UW) h = safe(\"hostUW\", function () { return UW.alloc().initWithWindowScene_(scene); }, null);\n  }\n  if (!h) { hostFailed = true; log(\"[设置文字覆盖] 宿主窗口建不出来\"); return false; }\n  hostWindow = h; holder = h;\n  var ok = safe(\"hostSetup\", function () {\n    h.setHidden_(true);\n    whenGone(h, \"setHidden:\", 1);\n    h.setWindowLevel_(2002);\n    h.setBackgroundColor_(clearColor());\n    h.setHidden_(false);\n    return true;\n  }, false);\n  if (!ok) {\n    safe(\"hostRollback\", function () { h.setHidden_(true); h.setWindowLevel_(0); });\n    hostWindow = holder = null; hostFailed = true;\n    return false;\n  }\n  log(\"[设置文字覆盖] 已启用，打开设置自动盖字\");\n  return true;\n}\nfunction teardown() {\n  for (var i = 0; i < overlays.length; i++) {\n    (function (o) { safe(\"rmOv\", function () { o.view.removeFromSuperview(); }); })(overlays[i]);\n  }\n  overlays = [];\n  if (holder) safe(\"hideHost\", function () { holder.setHidden_(true); });\n}\n\n// ---------------- 规则与样式 ----------------\nfunction parseRules() {\n  var raw = String(P(\"rules\", \"关于本机=乐小熙的iPhone\") || \"\");\n  var parts = raw.split(/[;；\\n]/), rules = [];\n  for (var i = 0; i < parts.length; i++) {\n    var eq = parts[i].indexOf(\"=\");\n    if (eq <= 0) continue;\n    var from = parts[i].slice(0, eq).trim();\n    var to = parts[i].slice(eq + 1).trim();\n    if (from) rules.push({ from: from, to: to });\n  }\n  return rules;\n}\nfunction isDark() {\n  var mode = P(\"bgMode\", \"自动\");\n  if (mode === \"黑底\") return true;\n  if (mode === \"白底\") return false;\n  return safe(\"dark\", function () {\n    var tc = holder && holder.traitCollection();\n    return tc && Number(tc.userInterfaceStyle()) === 2;\n  }, false);\n}\nfunction ensureOverlays() {\n  var rules = parseRules();\n  if (overlays.length !== rules.length) teardown(), ensureHost();\n  for (var i = 0; i < rules.length; i++) {\n    if (!overlays[i]) {\n      var v = uiView([0, 0, 10, 10], white(1), 0);\n      if (!v) continue;\n      var l = uiLabel([2, 0, 10, 10], rules[i].to, Number(P(\"fontSize\", 17)),\n                      color(0, 0, 0, 1), 0, false);\n      safe(\"ovSetup\", function () {\n        v.setUserInteractionEnabled_(false);\n        if (l) v.addSubview_(l);\n      });\n      addPan(v);\n      holder.addSubview_(v);\n      overlays[i] = { view: v, label: l, from: rules[i].from, to: rules[i].to };\n    }\n    overlays[i].from = rules[i].from;\n    overlays[i].to = rules[i].to;\n  }\n}\nfunction styleOverlay(o, frame) {\n  var dark = isDark();\n  var calib = !!P(\"calibrate\", false);\n  safe(\"ovStyle\", function () {\n    o.view.setFrame_(frame);\n    o.view.setBackgroundColor_(dark ? color(0.11, 0.11, 0.12, 1) : white(1));\n    o.view.setUserInteractionEnabled_(calib);\n    o.view.layer().setBorderWidth_(calib ? 1.5 : 0);\n    if (calib) o.view.layer().setBorderColor_(color(1, 0.2, 0.2, 1).CGColor());\n    if (o.label) {\n      o.label.setFrame_([2, 0, frame[2] - 4, frame[3]]);\n      o.label.setText_(o.to);\n      o.label.setTextColor_(dark ? white(0.96) : color(0, 0, 0, 1));\n      o.label.setFont_(C(\"UIFont\").systemFontOfSize_(Number(P(\"fontSize\", 17))));\n      o.label.setTextAlignment_(0);\n    }\n    o.view.setHidden_(false);\n    holder.bringSubviewToFront_(o.view);\n  });\n}\nfunction hideOverlays() {\n  for (var i = 0; i < overlays.length; i++) {\n    (function (o) { safe(\"hideOv\", function () { o.view.setHidden_(true); }); })(overlays[i]);\n  }\n}\n\n// ---------------- AX 定位原字 ----------------\nfunction loadAX() {\n  var paths = [\n    \"/System/Library/PrivateFrameworks/AXRuntime.framework\",\n    \"/System/Library/PrivateFrameworks/AccessibilityUtilities.framework\"\n  ];\n  for (var i = 0; i < paths.length; i++) {\n    (function (p) {\n      safe(\"loadAX\", function () {\n        var b = C(\"NSBundle\").bundleWithPath_(p);\n        if (b) b.load();\n      });\n    })(paths[i]);\n  }\n}\nfunction callStr(obj, sels) {\n  for (var i = 0; i < sels.length; i++) {\n    var v = safe(\"callStr\", function () {\n      if (!obj.respondsToSelector_(sels[i])) return \"\";\n      return str(obj.call(sels[i]));\n    }, \"\");\n    if (v) return v;\n  }\n  return \"\";\n}\nfunction axChildren(el) {\n  var sels = [\"children\", \"accessibilityChildren\", \"childElements\", \"visibleChildren\"];\n  for (var i = 0; i < sels.length; i++) {\n    var arr = safe(\"axKids\", function () {\n      if (!el.respondsToSelector_(sels[i])) return [];\n      return toArray(el.call(sels[i]));\n    }, []);\n    if (arr.length) return arr;\n  }\n  return [];\n}\nfunction axFrame(el) {\n  var sels = [\"frame\", \"accessibilityFrame\", \"rect\"];\n  for (var i = 0; i < sels.length; i++) {\n    var f = safe(\"axFrame\", function () {\n      if (!el.respondsToSelector_(sels[i])) return null;\n      var v = el.call(sels[i]);\n      if (v && v.length >= 4 && Number(v[2]) > 0) {\n        return [Number(v[0]), Number(v[1]), Number(v[2]), Number(v[3])];\n      }\n      return null;\n    }, null);\n    if (f) return f;\n  }\n  return null;\n}\nfunction findAXFrames(wanted) {\n  var found = {};\n  loadAX();\n  var AX = C(\"AXElement\");\n  var roots = [];\n  if (AX) {\n    var sels = [\"systemWideElement\", \"frontmostApplicationElement\",\n                \"frontMostApplicationElement\", \"currentApplicationElement\"];\n    for (var r = 0; r < sels.length; r++) {\n      (function (sel) {\n        safe(\"axRoot\", function () {\n          if (AX.respondsToSelector_(sel)) {\n            var root = AX.call(sel);\n            if (root) roots.push(root);\n          }\n        });\n      })(sels[r]);\n      if (roots.length) break;\n    }\n  }\n  if (!roots.length) {\n    safe(\"frontAX\", function () {\n      var app = appObj();\n      if (app && app.respondsToSelector_(\"_accessibilityFrontMostApplication\")) {\n        var front = app.call(\"_accessibilityFrontMostApplication\");\n        if (front) roots.push(front);\n      }\n    });\n  }\n  var seen = {}, nodes = 0;\n  var stack = [];\n  for (var i = 0; i < roots.length; i++) stack.push({ el: roots[i], depth: 0 });\n  while (stack.length && nodes < 1500) {\n    var item = stack.pop(), el = item.el;\n    if (!el || item.depth > 14) continue;\n    var key = safe(\"axKey\", function () { return String(el); }, \"\");\n    if (key && seen[key]) continue;\n    if (key) seen[key] = true;\n    nodes++;\n    var label = callStr(el, [\"label\", \"accessibilityLabel\", \"title\", \"value\"]);\n    if (label) {\n      for (var w = 0; w < wanted.length; w++) {\n        if (!found[wanted[w]] && label.indexOf(wanted[w]) >= 0) {\n          var f = axFrame(el);\n          if (f) found[wanted[w]] = f;\n        }\n      }\n    }\n    var kids = axChildren(el);\n    for (var k = kids.length - 1; k >= 0; k--) {\n      stack.push({ el: kids[k], depth: item.depth + 1 });\n    }\n  }\n  return found;\n}\n\n// ---------------- 主循环 ----------------\nfunction tick() {\n  if (!switchOn || !P(\"enabled\", true)) return;\n  if (!ensureHost()) return;\n  var front = frontBundle();\n  if (front !== \"com.apple.Preferences\" || isLockScreen()) { hideOverlays(); return; }\n  ensureOverlays();\n  if (!overlays.length) return;\n  var wanted = [];\n  for (var i = 0; i < overlays.length; i++) wanted.push(overlays[i].from);\n  var frames = {};\n  if (!P(\"manualOnly\", false)) frames = safe(\"findAX\", function () {\n    return findAXFrames(wanted);\n  }, {});\n  var sc = screenRect();\n  for (var j = 0; j < overlays.length; j++) {\n    var o = overlays[j];\n    var f = frames[o.from];\n    if (f) {\n      // 盖住原字整行文字区，宽度按新字长度放宽，高度贴合\n      var w = Math.max(f[2] + 8, o.to.length * Number(P(\"fontSize\", 17)) * 1.05 + 10);\n      w = Math.min(w, sc[2] - f[0] - 8);\n      styleOverlay(o, [f[0] - 2, f[1] - 1, w, f[3] + 2]);\n    } else if (j === 0 && P(\"manualFallback\", true)) {\n      styleOverlay(o, [Number(P(\"manualX\", 56)), Number(P(\"manualY\", 300)),\n                       Number(P(\"manualW\", 190)), Number(P(\"manualH\", 26))]);\n    } else {\n      safe(\"hideOne\", function () { o.view.setHidden_(true); });\n    }\n  }\n}\nonSwitch(function (on) {\n  switchOn = !!on;\n  if (switchOn) { hostFailed = false; tick(); } else teardown();\n});\nonPrefs(function () {\n  if (!P(\"enabled\", true)) teardown(); else tick();\n});\nafter(1.0, tick);\nevery(0.25, tick);\n"
+}
