@@ -1,16 +1,16 @@
 {
  "name": "魅族小窗 · 爸爸版源",
- "description": "jinsb 魅族小窗：竖排液态玻璃条、侧边栏杆桌面和 App 内长住横滑打开、长按拖拽靠边、「更多」搜索左右滑翻页；1.0.19 小窗逻辑换 MilkyWay 图层托管+方向跟随，横屏游戏自动横窗铺满。手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
+ "description": "jinsb 魅族小窗：竖排液态玻璃条、侧边栏杆桌面和 App 内长住横滑打开、长按拖拽靠边、「更多」搜索左右滑翻页；1.0.20 修打开设置/微信时小窗变大变小、画面缩放跳和闪（方向/尺寸稳定才采信、图层先建新再摘旧）。手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
  "packages": [
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.19",
+   "version": "1.0.20",
    "author": "Filefish（手势基于 WuBarlynn MIT；小窗逻辑借鉴 MilkyWay/34306）",
-   "description": "Flyme 风格自由小窗：竖排液态玻璃条呼出 QQ、微信、抖音、X、Turrit、网易云；侧边细栏杆桌面和 App 内都长住侧边、横滑打开（只开菜单不误开软件）、长按拖拽靠边吸附；「更多」液态玻璃选应用带搜索和左右滑翻页；拖动手柄缩放，迷你窗贴边隐藏，双击全屏。1.0.19 小窗逻辑换 MilkyWay 的：图层托管（_UISceneLayerHostContainerView 逐层 host view，键盘层单独放）代替 presenter，窗口方向跟随应用内容方向，横屏游戏自动横窗铺满，⟳ 按钮可手动翻转；保活补 MilkyWay 的停用/托管前台拦截。手势按钮保留爸爸版。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT），小窗逻辑借鉴 34306 MilkyWay/MilkyWayReborn（原作 akusio）。建议关掉内置 MilkyWay 后重新注入，一次只开一个小窗。",
+   "description": "Flyme 风格自由小窗：竖排液态玻璃条呼出 QQ、微信、抖音、X、Turrit、网易云；侧边细栏杆桌面和 App 内都长住侧边、横滑打开（只开菜单不误开软件）、长按拖拽靠边吸附；「更多」液态玻璃选应用带搜索和左右滑翻页；拖动手柄缩放，迷你窗贴边隐藏，双击全屏。1.0.20 修打开设置/微信时小窗变大变小、画面缩放跳和闪：方向/场景尺寸瞬时值连续两拍稳定才采信（横竖都支持的应用切应用后 1.2 秒内方向不采信），图层只处理自己场景、按对象比对、先建新 host 再摘旧的不清屏，几何没变不重复写 frame，保活钩子不再误拦没 id 的前台场景，改尺寸不跳位。1.0.19 小窗逻辑换 MilkyWay 的：图层托管代替 presenter，横屏游戏自动横窗铺满，⟳ 可手动翻转。手势按钮保留爸爸版。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT），小窗逻辑借鉴 34306 MilkyWay/MilkyWayReborn（原作 akusio）。建议关掉内置 MilkyWay 后重新注入，一次只开一个小窗。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.19.json",
-   "sha256": "cbeb95bc5a2e9c6857f05471b1e9d60a30529e0affb6b8412f65a1a42c6ed02e"
+   "file": "packages/com.filefish.meizu-window-1.0.20.json",
+   "sha256": "18a603b30ecdea14eb7a8f53808e56960b41bb012c34ed4eef4e9f50fb9f493d"
   }
  ]
 }

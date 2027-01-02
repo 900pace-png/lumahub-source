@@ -10,6 +10,8 @@ https://cdn.jsdelivr.net/gh/900pace-png/lumahub-source@main/meizu-window/repo.js
 
 手势（爸爸版保留）：桌面边角向内滑呼出竖排液态玻璃条；侧边细栏杆桌面和 App 内都长住侧边、横滑打开（只开菜单不误开软件，点图标才开），长按栏杆拖拽靠边吸附；「更多」液态玻璃面板带搜索、左右滑翻页；拖手柄缩放、上滑收迷你、下滑/双击全屏；迷你窗拖动贴边隐藏、单击还原、双击全屏；左上角 ⟳ 手动翻转方向。
 
+1.0.20 修打开设置/微信时小窗变大变小、画面缩放跳和闪：方向/场景尺寸连续两拍稳定才采信，图层只处理自己场景且先建新 host 再摘旧的，几何没变不重复写 frame，保活钩子不再误拦前台场景。
+
 小窗逻辑（1.0.19 起换 MilkyWay 的）：图层托管 `_UISceneLayerHostContainerView` 逐层 `_createHostViewForLayer:`（键盘外部层单独全屏放），代替 presenter 的 presentationView；窗口方向跟随应用内容方向（`settings.interfaceOrientation` + `supportedInterfaceOrientations`），横屏游戏自动横窗铺满；保活强制前台并拦截停用/托管前台关闭。图层托管建不出来时回退 presenter。
 
 建议关掉 jinsb 内置 MilkyWay 后重新注入，一次只开一个小窗插件。未真机验证。
