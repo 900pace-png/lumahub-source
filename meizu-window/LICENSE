@@ -21,3 +21,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Modifications for this version: Filefish, 2027. Based on WuBarlynn jinsb-meizu-freeform 2.6.2.
+
+Window-hosting/orientation logic in 1.0.19+ is an original JS implementation
+inspired by MilkyWay (34306/jinsb built-in; 34306/MilkyWayReborn, original
+MilkyWay2 by akusio). No MilkyWay native code is included. That repository
+did not declare a licence at the time of writing; credit retained here.
