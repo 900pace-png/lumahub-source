@@ -1,6 +1,6 @@
 {
- "name": "设置文字读取 · 爸爸版源",
- "description": "jinsb 插件：读取系统设置当前页面的文字信息。SpringBoard 版打开设置点「读文字」走无障碍读；设置内精确版注入设置进程逐个读（jinsb 2.7.0 拒绝系统 App 时用 SpringBoard 版）。",
+ "name": "设置文字修改 · 爸爸版源",
+ "description": "jinsb 插件：修改系统设置里显示的文字（设置内版按规则替换，如 关于本机=乐小熙的iPhone；SpringBoard 版读当前页文字核对原字）。jinsb 2.7.0 拒绝系统 App，修改版要用 2.6.0 注入设置。",
  "packages": [
   {
    "id": "com.filefish.settings-text-reader",
@@ -14,13 +14,13 @@
   },
   {
    "id": "com.filefish.settings-text-reader-inapp",
-   "name": "设置文字读取 · 设置内精确版",
-   "version": "1.0.0",
+   "name": "设置文字修改 · 设置内版",
+   "version": "1.1.0",
    "author": "Filefish",
-   "description": "注入系统设置进程，逐个遍历当前页面视图树读 UILabel/输入框/按钮/无障碍文字，按位置排序列清单，可复制全部。注意 jinsb 2.7.0 起系统自带 App 注入前被拒绝，设置也算，那版请用同源 SpringBoard 版；注入器允许系统 App 时本版最准。未真机验证。",
+   "description": "修改系统设置里显示的文字：按规则替换（默认 关于本机=乐小熙的iPhone），新页面出现自动换，只改显示不改真实数据，关插件恢复。规则在插件设置里填 原字=新字，多条分号隔开。注意 jinsb 2.7.0 拒绝注入系统自带 App，要用 jinsb 2.6.0 或放行系统 App 的注入器注入设置。未真机验证。",
    "section": "工具",
-   "file": "packages/com.filefish.settings-text-reader-inapp-1.0.0.json",
-   "sha256": "9ee80e6dc1b9575aa949d7c78024fe468aa9ff07a1bf2ee496235f9071596a96"
+   "file": "packages/com.filefish.settings-text-reader-inapp-1.1.0.json",
+   "sha256": "bcb7d9dd6e0c9fc26b1d7693bd0418a9efd8cf9e21829e954baa04b34bff6d3d"
   }
  ]
 }
