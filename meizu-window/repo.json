@@ -1,16 +1,16 @@
 {
  "name": "魅族小窗 · 爸爸版源",
- "description": "jinsb 魅族小窗：1.0.44 左下圆弧改到小窗角外面：照爸爸安卓视频，白弧贴在左下角外侧、与窗角同心留一条缝，不再贴窗内；容器向左/下扩48保证窗外那截能按，迷你圆弧也在角外，手势不变（拖缩放/双击全屏）。 手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
+ "description": "jinsb 魅族小窗：1.0.45 爸爸截图说1.0.44圆弧太大太远不对：根因环圆心偏左34下14被推离窗角；照视频改小弧紧贴角外，圆心对准窗左下圆角圆心、半径30（圆角26+4缝）、白弧细描边，迷你半径=迷你圆角+4，手势不变。 手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
  "packages": [
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.44",
+   "version": "1.0.45",
    "author": "Filefish（手势基于 WuBarlynn MIT；小窗逻辑借鉴 MilkyWay/34306）",
-   "description": "1.0.44 左下圆弧改到小窗角外面：照爸爸安卓视频，白弧贴在左下角外侧、与窗角同心留一条缝，不再贴窗内；容器向左/下扩48保证窗外那截能按，迷你圆弧也在角外，手势不变（拖缩放/双击全屏）。",
+   "description": "1.0.45 爸爸截图说1.0.44圆弧太大太远不对：根因环圆心偏左34下14被推离窗角；照视频改小弧紧贴角外，圆心对准窗左下圆角圆心、半径30（圆角26+4缝）、白弧细描边，迷你半径=迷你圆角+4，手势不变。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.44.json",
-   "sha256": "585eef0b363d2ba3bb8f37382ad49dcf3cbc3387057ef1bf408a42791a6824e3"
+   "file": "packages/com.filefish.meizu-window-1.0.45.json",
+   "sha256": "a63241c59f1c0653a0d34a623fabcd1164769a064cd5cc88505f55589919b6e5"
   }
  ]
 }
