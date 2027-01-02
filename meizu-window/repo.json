@@ -5,12 +5,12 @@
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.10",
+   "version": "1.0.11",
    "author": "Filefish（基于 WuBarlynn MIT 源码）",
    "description": "Flyme 风格自由小窗：竖排液态玻璃条呼出 QQ、微信、抖音、X、Turrit、网易云；侧边细栏杆桌面和 App 内都长住侧边、只保留横滑打开（右侧往左滑/左侧往右滑），横滑只开菜单不选应用、松手停在菜单点图标才开，不会误开中间软件，点按栏杆不开菜单；长按栏杆可拖到左边/右边/上下、松手靠边吸附；「更多」选择应用是液态玻璃面板，带搜索框（应用名/包名过滤）、左右滑翻页和页码点；拖动手柄缩放，迷你窗拖动贴边隐藏，手柄/迷你窗双击全屏；横屏游戏（默认王者荣耀）自动旋转转正铺满横屏宽窗，窗口菜单可手动横竖切换。打开/切换其他应用时插件定时检查让路系统动画、不再卡一下。无需 MilkyWay。基于 WuBarlynn 魅族小窗全手势 2.6.2（MIT）。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.10.json",
-   "sha256": "a41d022af7f6373252cff4cfcfe084411e392b4386ebd041f2cd8065504b1d24"
+   "file": "packages/com.filefish.meizu-window-1.0.11.json",
+   "sha256": "17e1ec9bb5257a6d8a91c98b7005cf6291be1b7510d524e2cf7bce30b636438f"
   }
  ]
 }
