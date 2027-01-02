@@ -1,0 +1,26 @@
+{
+ "name": "设置文字读取 · 爸爸版源",
+ "description": "jinsb 插件：读取系统设置当前页面的文字信息。SpringBoard 版打开设置点「读文字」走无障碍读；设置内精确版注入设置进程逐个读（jinsb 2.7.0 拒绝系统 App 时用 SpringBoard 版）。",
+ "packages": [
+  {
+   "id": "com.filefish.settings-text-reader",
+   "name": "设置文字读取 · 爸爸版",
+   "version": "1.0.0",
+   "author": "Filefish",
+   "description": "打开系统设置，右下角点「读文字」，读取当前设置页面的全部文字信息，按从上到下排成清单，可复制全部。跑在 SpringBoard 走无障碍读取（jinsb 2.7.0 拒绝注入系统自带 App，设置也不能注入，所以用这条路）。读不到时面板显示诊断信息，截图发回迭代。未真机验证。",
+   "section": "工具",
+   "file": "packages/com.filefish.settings-text-reader-1.0.0.json",
+   "sha256": "69682d4543c85207dc05ad2d9926249711cc56683166b44dc59e16a10f999de7"
+  },
+  {
+   "id": "com.filefish.settings-text-reader-inapp",
+   "name": "设置文字读取 · 设置内精确版",
+   "version": "1.0.0",
+   "author": "Filefish",
+   "description": "注入系统设置进程，逐个遍历当前页面视图树读 UILabel/输入框/按钮/无障碍文字，按位置排序列清单，可复制全部。注意 jinsb 2.7.0 起系统自带 App 注入前被拒绝，设置也算，那版请用同源 SpringBoard 版；注入器允许系统 App 时本版最准。未真机验证。",
+   "section": "工具",
+   "file": "packages/com.filefish.settings-text-reader-inapp-1.0.0.json",
+   "sha256": "9ee80e6dc1b9575aa949d7c78024fe468aa9ff07a1bf2ee496235f9071596a96"
+  }
+ ]
+}
