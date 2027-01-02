@@ -1,16 +1,16 @@
 {
  "name": "魅族小窗 · 爸爸版源",
- "description": "jinsb 魅族小窗：1.0.43 修微信小窗开着时桌面点微信图标不能全屏：点图标前台切到小窗应用时关小窗恢复整屏尺寸（刚打开3秒内不误关）；含1.0.42灵敏度/最小点击展开修复（触控区底色恢复0.02、退回旧版UIPan）。 手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
+ "description": "jinsb 魅族小窗：1.0.44 左下圆弧改到小窗角外面：照爸爸安卓视频，白弧贴在左下角外侧、与窗角同心留一条缝，不再贴窗内；容器向左/下扩48保证窗外那截能按，迷你圆弧也在角外，手势不变（拖缩放/双击全屏）。 手势基于 WuBarlynn MIT，小窗逻辑借鉴 34306 MilkyWay。",
  "packages": [
   {
    "id": "com.filefish.meizu-window",
    "name": "魅族小窗 · 爸爸版",
-   "version": "1.0.43",
+   "version": "1.0.44",
    "author": "Filefish（手势基于 WuBarlynn MIT；小窗逻辑借鉴 MilkyWay/34306）",
-   "description": "1.0.43 修微信小窗开着时桌面点微信图标不能全屏：点图标前台切到小窗应用时关小窗恢复整屏尺寸（刚打开3秒内不误关）；含1.0.42灵敏度/最小点击展开修复（触控区底色恢复0.02、退回旧版UIPan）。",
+   "description": "1.0.44 左下圆弧改到小窗角外面：照爸爸安卓视频，白弧贴在左下角外侧、与窗角同心留一条缝，不再贴窗内；容器向左/下扩48保证窗外那截能按，迷你圆弧也在角外，手势不变（拖缩放/双击全屏）。",
    "section": "界面",
-   "file": "packages/com.filefish.meizu-window-1.0.43.json",
-   "sha256": "0139f28d0975922977111e78d83de4eafb9bf0acbaed139ebf7b4f8b4d4dfa32"
+   "file": "packages/com.filefish.meizu-window-1.0.44.json",
+   "sha256": "585eef0b363d2ba3bb8f37382ad49dcf3cbc3387057ef1bf408a42791a6824e3"
   }
  ]
 }
